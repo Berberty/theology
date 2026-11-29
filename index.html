@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0c1529">
+<title>Das verborgene Licht · Friede des Herzens – Ein Weg mit Norbert Prebeck</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{max-width:100%;overflow-x:hidden}
+html{font-size:clamp(13px,.5vw + .95vh,21px);-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,sans-serif;color:var(--ink);background:var(--bg1);transition:background .6s,color .6s;overflow:hidden;-webkit-tap-highlight-color:transparent}
+.licht{--bg1:#0c1529;--bg2:#1c2c50;--ink:#eef1f8;--muted:#a9b5cc;--card:rgba(255,255,255,.065);--card2:rgba(255,255,255,.12);--line:rgba(255,255,255,.16);--acc:#f2c25b;--acc2:#ffe4a3;--accInk:#1a1406;--ok:#7fd3a2;--bad:#ff8f86;--glowc:255,214,120}
+.acker{--bg1:#f5eddc;--bg2:#e6d6b6;--ink:#2e2315;--muted:#7b6a50;--card:#fffaf0;--card2:#fff3dc;--line:#d8c6a2;--acc:#a8691a;--acc2:#e2a640;--accInk:#fff;--ok:#3f7f34;--bad:#b0402f;--glowc:232,170,60}
+#app{height:100vh;height:100dvh;display:grid;grid-template-rows:auto 1fr auto;grid-template-columns:minmax(0,1fr);width:100%;background:radial-gradient(120% 90% at 50% 0%,var(--bg2),var(--bg1) 70%)}
+.serif,h1,h2,blockquote,.big{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
+header{display:flex;align-items:center;gap:1rem;padding:.55rem 1.2rem;border-bottom:1px solid var(--line);min-height:3rem}
+header .crumb{flex:1;min-width:0;font-size:.85rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header .crumb b{color:var(--ink);font-weight:600}
+.dots{display:flex;gap:.35rem;flex-wrap:wrap;justify-content:flex-end;max-width:45%}
+.dot{width:.7rem;height:.7rem;border-radius:50%;border:1.5px solid var(--muted);background:transparent;cursor:pointer;padding:0}
+.dot.d{background:var(--muted)}
+.dot.c{background:var(--acc);border-color:var(--acc);transform:scale(1.25)}
+.dot:disabled{opacity:.35;cursor:default}
+button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;touch-action:manipulation}
+.hbtn{font-size:.85rem;padding:.4rem .8rem;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
+.hbtn:hover{background:var(--card)}
+main{position:relative;overflow:auto;-webkit-overflow-scrolling:touch;display:flex;padding:1rem 1.4rem}
+footer{display:flex;align-items:center;gap:1rem;padding:.6rem 1.2rem;border-top:1px solid var(--line);height:4rem;flex-shrink:0}
+footer .hint{flex:1;min-width:0;text-align:center;font-size:.85rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav{white-space:nowrap;padding:.65rem 1.4rem;border-radius:999px;font-weight:600;border:1px solid var(--line)}
+.nav.primary{min-width:8.5rem;background:var(--acc);color:var(--accInk);border-color:var(--acc)}
+.nav:disabled{opacity:.35;cursor:not-allowed;filter:grayscale(.6)}
+.nav.pulse:not(:disabled){animation:pulse 1.6s ease-in-out 2}
+@keyframes pulse{50%{box-shadow:0 0 0 .5rem rgba(var(--glowc),.25)}}
+.slide{margin:auto;width:100%;max-width:62rem;display:flex;flex-direction:column;gap:.9rem;animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+h2{font-size:1.85rem;font-weight:600;line-height:1.15;color:var(--ink)}
+h2 small{display:block;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:.3rem;font-weight:700}
+.txt{font-size:1.05rem;line-height:1.5;color:var(--ink)}
+.txt p+p{margin-top:.5rem}
+.muted{color:var(--muted)}
+.small{font-size:.82em;color:var(--muted)}
+blockquote{font-size:1.18rem;line-height:1.42;font-style:italic;border-left:3px solid var(--acc);padding:.35rem 0 .35rem 1rem;margin:.3rem 0;color:var(--ink)}
+blockquote cite{display:block;font-style:normal;font-size:.72rem;letter-spacing:.06em;color:var(--muted);margin-top:.25rem;font-family:-apple-system,BlinkMacSystemFont,sans-serif}
+.widget{display:flex;flex-direction:column;gap:.8rem}
+.after{padding:.8rem 1rem;border-radius:.9rem;background:var(--card2);border:1px solid var(--acc);font-size:1.02rem;line-height:1.45;animation:fade .5s ease}
+.after blockquote{border:none;padding:0;margin:0}
+.task{font-size:.82rem;color:var(--acc);font-weight:600;letter-spacing:.03em}
+.grb{display:inline-flex;align-items:center;gap:.25rem;margin-left:.6rem;padding:.1rem .5rem;border-radius:999px;border:1px solid #e2b340;color:#e2b340;font-size:.85em;letter-spacing:.06em}
+.tile .tgr{position:absolute;bottom:.4rem;right:.5rem;line-height:0}
+/* Titelfolie */
+.title{align-items:center;text-align:center;gap:1.1rem}
+.title .num{font-size:.9rem;letter-spacing:.3em;text-transform:uppercase;color:var(--acc);font-weight:700}
+.title h1{font-size:3rem;line-height:1.1;font-weight:600}
+.title .src{font-size:.9rem;color:var(--muted)}
+.title .intro{font-size:1.3rem;max-width:36rem;line-height:1.45;font-style:italic}
+.emblem{width:7rem;height:7rem;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,rgba(var(--glowc),.55),rgba(var(--glowc),0) 70%);animation:breathe 4s ease-in-out infinite}
+.emblem svg{width:4rem;height:4rem}
+@keyframes breathe{50%{transform:scale(1.08)}}
+/* Karten */
+.cards{display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));gap:.7rem}
+.card{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:.9rem 1rem;min-height:5.2rem;display:flex;flex-direction:column;gap:.35rem;transition:transform .2s,background .3s,border-color .3s;position:relative}
+.card:hover{transform:translateY(-2px)}
+.card b{font-size:1.02rem;line-height:1.3}
+.card p{display:none;font-size:.95rem;line-height:1.42;color:var(--ink)}
+.card .tap{font-size:.75rem;color:var(--acc);font-weight:600;margin-top:auto}
+.card.open{background:var(--card2);border-color:var(--acc);cursor:default;transform:none}
+.card.open p{display:block;animation:fade .4s}
+.card.open .tap{display:none}
+.card .ic{font-size:1.5rem}
+.glowbox{border-radius:1.2rem;transition:box-shadow .6s;box-shadow:0 0 calc(var(--glow,0)*4rem) calc(var(--glow,0)*1rem) rgba(var(--glowc),calc(var(--glow,0)*.45))}
+/* Auswahl */
+.q{font-weight:600;font-size:1.08rem}
+.opts{display:flex;flex-direction:column;gap:.5rem}
+.opt{text-align:left;padding:.7rem 1rem;border-radius:.8rem;border:1px solid var(--line);background:var(--card);line-height:1.35;transition:background .2s,border-color .2s}
+.opt:hover:not(:disabled){border-color:var(--acc)}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,transparent)}
+.opt.bad{border-color:var(--bad);opacity:.6}
+.opt:disabled{cursor:default}
+.shake{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.fbk{font-size:.9rem;min-height:1.2rem}
+.fbk.bad{color:var(--bad)}
+/* Einschätzung */
+.opt.sel{border-color:var(--acc);background:var(--card2)}
+.badge{display:inline-block;margin-left:.4rem;font-size:.7rem;padding:.12rem .5rem;border-radius:999px;background:var(--acc);color:var(--accInk);font-weight:700;vertical-align:.1em}
+/* Gegenüberstellung */
+.ctr{display:flex;flex-direction:column;gap:.45rem}
+.crow{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;text-align:left;width:100%}
+.crow span{padding:.55rem .85rem;border-radius:.75rem;background:var(--card);border:1px solid var(--line);line-height:1.32;font-size:.95rem;display:flex;align-items:center}
+.crow .r i{font-style:normal;font-size:.75rem;font-weight:600;color:var(--acc)}
+.crow.open .r{background:var(--card2);border-color:var(--acc);animation:fade .4s}
+.crow.head span{background:none;border:none;padding:.1rem .85rem;font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.crow.open{cursor:default}
+.lvl.ln{background:var(--card)}
+/* Sortieren */
+.sortchip{align-self:center;padding:.75rem 1.2rem;border-radius:.9rem;background:var(--card2);border:1.5px dashed var(--acc);font-size:1.05rem;text-align:center;max-width:36rem;line-height:1.35}
+.bins{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.bin{border:1px solid var(--line);border-radius:1rem;background:var(--card);padding:.6rem;display:flex;flex-direction:column;gap:.4rem;min-height:8rem}
+.binbtn{padding:.55rem .8rem;border-radius:.7rem;background:var(--acc);color:var(--accInk);font-weight:700}
+.binbtn:disabled{opacity:.5}
+.placed{font-size:.9rem;padding:.35rem .6rem;border-radius:.5rem;background:var(--card2);animation:fade .35s;line-height:1.3}
+/* Zuordnen */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:.5rem 1.4rem}
+.mcol{display:flex;flex-direction:column;gap:.5rem}
+.mitem{text-align:left;padding:.6rem .85rem;border-radius:.75rem;border:1px solid var(--line);background:var(--card);line-height:1.3;font-size:.95rem;min-height:3rem;transition:all .2s}
+.mitem.sel{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+.mitem.lock{cursor:default;border-color:transparent;color:#1d1a12}
+.mitem.c0{background:#f6d58a}.mitem.c1{background:#a9dcc0}.mitem.c2{background:#b9cdf3}.mitem.c3{background:#f2b8b0}.mitem.c4{background:#d8c3f0}
+/* Reflexion */
+textarea{width:100%;min-height:4.2rem;font:inherit;font-size:1.02rem;line-height:1.45;padding:.8rem 1rem;border-radius:.9rem;border:1px solid var(--line);background:var(--card);color:var(--ink);resize:vertical}
+textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+.note{font-size:.78rem;color:var(--muted)}
+/* Stimmungen */
+.moods{display:grid;grid-template-columns:repeat(8,1fr);gap:.45rem}
+.mood{display:flex;flex-direction:column;align-items:center;gap:.15rem;padding:.5rem .2rem;border-radius:.9rem;border:1px solid var(--line);background:var(--card);transition:transform .15s,border-color .2s,background .2s}
+.mood span{font-size:1.9rem;line-height:1.1}
+.mood small{font-size:.7rem;color:var(--muted)}
+.mood:hover{transform:translateY(-2px)}
+.mood.sel{border-color:var(--acc);background:var(--card2);box-shadow:0 0 0 2px var(--acc) inset;transform:scale(1.06)}
+/* Chips */
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
+.chip{padding:.6rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:var(--card);transition:all .6s}
+.chip.gone{opacity:.3;transform:scale(.85);text-decoration:line-through;filter:blur(1px)}
+.chip.sel{background:var(--acc);color:var(--accInk);border-color:var(--acc)}
+.formula{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:2rem;text-align:center;color:var(--acc2);text-shadow:0 0 1.4rem rgba(var(--glowc),.8);animation:fade 1s}
+.acker .formula{color:var(--acc)}
+.btn{align-self:center;padding:.7rem 1.4rem;border-radius:999px;background:var(--acc);color:var(--accInk);font-weight:700;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.4}
+.row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+/* Meter */
+.meters{display:grid;grid-template-columns:auto 1fr;gap:.45rem .8rem;align-items:center;font-size:.9rem}
+.meter{height:.8rem;border-radius:999px;background:var(--card2);overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--acc);border-radius:999px;transition:width .8s cubic-bezier(.3,1.4,.6,1)}
+/* Licht-Halten */
+.dark{position:relative;border-radius:1.2rem;height:13rem;background:#05080f;overflow:hidden;display:grid;place-items:center;border:1px solid var(--line)}
+.dark .light{position:absolute;inset:-30%;background:radial-gradient(circle,rgba(255,226,150,calc(var(--p,0)*.95)) 0%,rgba(255,200,90,calc(var(--p,0)*.5)) calc(var(--p,0)*38%),transparent calc(var(--p,0)*70% + 1%));pointer-events:none}
+.dark .btn{position:relative;z-index:2;touch-action:none}
+/* Zeitstrahl */
+.tl{position:relative;height:9.5rem;margin:0 1rem}
+.tl .axis{position:absolute;left:0;right:0;top:50%;height:3px;background:linear-gradient(90deg,var(--line),var(--acc));border-radius:3px}
+.tl .ev{position:absolute;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center}
+.tl .pt{width:1.15rem;height:1.15rem;border-radius:50%;background:var(--bg1);border:3px solid var(--acc);position:relative;z-index:2}
+.tl .ev.v .pt{background:var(--acc)}
+.tl .ev.s .pt{box-shadow:0 0 0 .35rem rgba(var(--glowc),.35)}
+.tl .lab{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:.82rem;text-align:center;line-height:1.2}
+.tl .ev.first .lab{left:-.4rem;transform:none;text-align:left}.tl .ev.last .lab{left:auto;right:-.4rem;transform:none;text-align:right}
+.tl .ev.up .lab{bottom:1.6rem}.tl .ev.dn .lab{top:1.6rem}
+.tl .lab span{display:block;color:var(--muted);font-size:.72rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:.8rem 1rem;min-height:6.5rem;line-height:1.45}
+.panel b{color:var(--acc)}
+/* Kompass */
+.compass{width:12rem;height:12rem;border-radius:50%;margin:0 auto;position:relative;background:radial-gradient(circle,var(--card2),var(--card));border:2px solid var(--line);box-shadow:inset 0 0 1.5rem rgba(0,0,0,.25)}
+.compass .n{position:absolute;top:.4rem;left:50%;transform:translateX(-50%);font-weight:800;color:var(--acc)}
+.compass .needle{position:absolute;inset:0;transition:transform .08s linear}
+.compass .needle.set{transition:transform 1.6s cubic-bezier(.2,1.5,.4,1)}
+.compass .needle svg{width:100%;height:100%}
+.compass.ok{box-shadow:0 0 2.5rem rgba(var(--glowc),.55),inset 0 0 1.5rem rgba(0,0,0,.2)}
+/* Kreuz */
+.crossbox{position:relative;height:13rem;max-width:30rem;width:100%;margin:0 auto}
+.beam{position:absolute;background:linear-gradient(var(--acc2),var(--acc));border-radius:.4rem;display:grid;place-items:center;color:var(--accInk);font-weight:700;font-size:.82rem;transition:transform 1.4s cubic-bezier(.5,0,.2,1),box-shadow 1s;text-align:center;line-height:1.15}
+.beam.v{width:3.2rem;height:12.5rem;left:calc(50% - 1.6rem);top:.25rem;transform:translateX(-9rem) rotate(-10deg)}
+.beam.v{place-items:end center;padding-bottom:.7rem}
+.beam.v span{writing-mode:vertical-rl;transform:rotate(180deg)}
+.beam.h{height:3rem;width:15rem;left:calc(50% - 7.5rem);top:2.6rem;transform:translate(6rem,6.5rem) rotate(8deg)}
+.crossbox.j .beam{transform:none;box-shadow:0 0 2.5rem rgba(var(--glowc),.6)}
+/* Dreieinigkeit */
+.trin{display:grid;grid-template-columns:minmax(0,15rem) 1fr;gap:1.2rem;align-items:center}
+.trin svg{width:100%}
+.trin .node{cursor:pointer}
+.trin .node circle{fill:var(--card2);stroke:var(--acc);stroke-width:3;transition:fill .4s}
+.trin .node.v circle{fill:var(--acc)}
+.trin .node text{fill:var(--ink);font-size:15px;font-weight:700;text-anchor:middle;pointer-events:none}
+.trin .node.v text{fill:var(--accInk)}
+.trin line{stroke:var(--line);stroke-width:3;transition:stroke .6s}
+.trin.all line{stroke:var(--acc)}
+/* Teig */
+.bowlwrap{display:flex;flex-direction:column;align-items:center;gap:.6rem}
+.bowl{width:16rem;height:10rem;position:relative;overflow:hidden;border-radius:0 0 8rem 8rem/0 0 6rem 6rem;border:4px solid var(--acc);border-top:none;background:var(--card)}
+.dough{position:absolute;left:0;right:0;bottom:0;height:12%;background:radial-gradient(ellipse at 50% 0%,#fff6e0,#ecd3a2);border-radius:50% 50% 0 0/1.6rem 1.6rem 0 0;transition:height .25s linear}
+.dough.fall{transition:height .5s cubic-bezier(.6,0,1,1)}
+.dough i{position:absolute;width:.4rem;height:.4rem;border-radius:50%;background:rgba(160,120,60,.35)}
+/* Stufen */
+.levels{display:flex;flex-direction:column;gap:.5rem}
+.lvl{border-radius:.9rem;padding:.7rem 1rem;border:1px solid var(--line);display:none;line-height:1.42;animation:fade .5s}
+.lvl.on{display:block}
+.lvl b{display:block;font-size:1.05rem;margin-bottom:.15rem}
+.lvl.l0{background:color-mix(in srgb,#e6b44a 22%,transparent)}
+.lvl.l1{background:color-mix(in srgb,#c0503a 25%,transparent)}
+.lvl.l2{background:color-mix(in srgb,#5b6478 28%,transparent)}
+/* Radio */
+.radio{background:#2a2118;color:#ffdc9a;border-radius:1.2rem;padding:1rem 1.2rem;display:flex;flex-direction:column;gap:.7rem;border:3px solid #6b4e2c;box-shadow:inset 0 0 1.5rem rgba(0,0,0,.5)}
+.radio .freq{font-family:ui-monospace,Menlo,monospace;font-size:1.5rem;text-align:center;letter-spacing:.1em}
+.radio .msg{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:1.6rem;text-align:center;min-height:2.2rem;letter-spacing:.02em}
+.radio .msg.clear{text-shadow:0 0 1rem rgba(255,210,120,.9)}
+.radio input{width:100%;accent-color:#e2a640;height:2rem}
+.bars{display:flex;gap:3px;height:1.6rem;align-items:flex-end;justify-content:center}
+.bars i{width:5px;background:#e2a640;border-radius:2px;opacity:.7}
+/* Rucksack, Mauer, See */
+.scene{display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:center}
+.scene svg{width:9rem;height:auto}
+.wall{position:relative;height:11rem;border-radius:1rem;overflow:hidden;background:var(--card2);display:grid;place-items:center;border:1px solid var(--line)}
+.wall .hid{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:1.7rem;text-align:center;color:var(--acc);padding:1rem}
+.wall .bricks{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(3,1fr);gap:4px;padding:4px}
+.brick{background:linear-gradient(#a2694b,#7f4d35);border-radius:4px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.25);transition:transform .7s cubic-bezier(.5,0,1,1),opacity .7s}
+.brick.off{transform:translateY(14rem) rotate(25deg);opacity:0;pointer-events:none}
+canvas.lake{width:100%;height:13rem;border-radius:1rem;display:block;border:1px solid var(--line)}
+/* Kiesel */
+.pebbles{position:relative;height:11rem;overflow:hidden}
+.diamond{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:6rem;height:6rem;filter:drop-shadow(0 0 calc(var(--g,0)*2.2rem) rgba(var(--glowc),.95));transition:filter .8s}
+.peb{position:absolute;padding:.55rem .9rem;border-radius:2rem 1.6rem 2.2rem 1.4rem;background:linear-gradient(#a8a29a,#7d776f);color:#fff;font-size:.88rem;box-shadow:0 3px 0 rgba(0,0,0,.25);transition:transform .9s cubic-bezier(.5,0,1,1),opacity .9s;max-width:11rem;text-align:center;line-height:1.2}
+.peb.off{transform:translateY(16rem) rotate(30deg);opacity:0;pointer-events:none}
+/* Acker */
+.field{position:relative;height:12rem;border-radius:1rem;overflow:hidden;background:linear-gradient(#5a3d22,#3b2714);border:1px solid var(--line)}
+.field .treasure{position:absolute;left:50%;bottom:1.2rem;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.3rem;color:#ffe7a8;font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:1.05rem;opacity:.0;transition:opacity 1.6s;text-align:center}
+.field.open .treasure{opacity:1}
+.field .soil{position:absolute;inset:0;display:flex;flex-direction:column;transition:transform 1.8s cubic-bezier(.6,0,.3,1)}
+.field.open .soil{transform:translateY(-62%)}
+.field .soil div{flex:1;display:flex;align-items:center;justify-content:center;color:#fff3d6;font-size:.9rem;letter-spacing:.06em;background:repeating-linear-gradient(90deg,#8c6a3e 0 14px,#7a5a33 14px 28px);border-bottom:3px solid #5b4024}
+.field .soil div:nth-child(2n){background:repeating-linear-gradient(90deg,#86643a 0 14px,#74552f 14px 28px)}
+/* Waage */
+.scalebox{position:relative;height:10.5rem;max-width:30rem;width:100%;margin:0 auto}
+.scalebox .post{position:absolute;left:calc(50% - .25rem);top:1.3rem;width:.5rem;height:8.5rem;background:var(--acc);border-radius:.3rem}
+.scalebox .base{position:absolute;left:calc(50% - 3rem);bottom:0;width:6rem;height:.6rem;background:var(--acc);border-radius:.3rem}
+.scalebox .beamw{position:absolute;left:calc(50% - 11rem);top:1rem;width:22rem;height:.5rem;background:var(--acc2);border-radius:.3rem;transition:transform 1s cubic-bezier(.3,1.5,.5,1)}
+.pan{position:absolute;top:.25rem;width:8rem;text-align:center;transition:transform 1s cubic-bezier(.3,1.5,.5,1);transform-origin:50% 0}
+.pan.l{left:-4rem}.pan.r{right:-4rem}
+.pan i{display:block;width:1px;height:2.6rem;margin:0 auto;background:var(--muted)}
+.pan div{padding:.45rem .3rem;border-radius:0 0 3rem 3rem;background:var(--card2);border:2px solid var(--acc);font-size:.85rem;font-weight:700}
+/* Ich/Du */
+.idu{display:grid;place-items:center;height:11rem}
+.idu .core{border-radius:50%;display:grid;place-items:center;font-family:"Iowan Old Style",Palatino,Georgia,serif;font-weight:700;transition:all 1.4s cubic-bezier(.3,1.3,.5,1)}
+.idu .core.ich{width:5rem;height:5rem;background:color-mix(in srgb,var(--bad) 30%,transparent);border:3px solid var(--bad);font-size:1.4rem;box-shadow:0 0 0 .5rem color-mix(in srgb,var(--bad) 15%,transparent)}
+.idu .core.du{width:10.5rem;height:10.5rem;background:radial-gradient(circle,rgba(var(--glowc),.7),rgba(var(--glowc),.1));border:3px solid var(--acc);font-size:2.2rem}
+/* Vorhang */
+.veil{position:relative;height:11rem;border-radius:1rem;overflow:hidden;border:1px solid var(--line);background:radial-gradient(circle,#fff1c4,#f2c25b 45%,#7a5a1a 100%)}
+.veil .holy{position:absolute;inset:0;display:grid;place-items:center;font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:1.35rem;color:#2a1d05;font-weight:600}
+.veil .cur{position:absolute;top:0;bottom:0;width:50.5%;background:repeating-linear-gradient(90deg,#4a1622 0 12px,#5e1d2c 12px 24px);box-shadow:inset 0 -2rem 2rem rgba(0,0,0,.35);transition:transform 1.6s cubic-bezier(.6,0,.2,1),clip-path 1.6s}
+.veil .cur.l{left:0;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}.veil .cur.r{right:0;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.veil.torn .cur.l{transform:translateX(-96%) skewX(-6deg)}.veil.torn .cur.r{transform:translateX(96%) skewX(6deg)}
+/* Vorhang über die ganze Fläche */
+.curtain{position:absolute;inset:0;z-index:4;overflow:hidden}
+.curtain .ch{position:absolute;inset:0;transition:transform 1.6s cubic-bezier(.6,0,.2,1)}
+.curtain.tearing .ch{filter:drop-shadow(0 0 1.5px rgba(255,210,140,.75)) drop-shadow(0 0 6px rgba(0,0,0,.6))}
+.curtain .cf{position:absolute;inset:0;background:repeating-linear-gradient(90deg,#4a1622 0 14px,#5e1d2c 14px 28px);box-shadow:inset 0 -6rem 5rem rgba(0,0,0,.45),inset 0 3rem 3rem rgba(0,0,0,.3)}
+.curtain .crack{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+.curtain .crack{opacity:0}
+.curtain.tearing .crack{opacity:1}
+.curtain .crack polyline{fill:none;stroke:#ffe4a3;stroke-width:1;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 4px #f2c25b)}
+.curtain.tearing .crack polyline{transition:stroke-dashoffset 1.1s ease-in;stroke-dashoffset:0}
+.curtain.torn .crack{opacity:0;transition:opacity .5s}
+.curtain.tearing .ch.l{transform:translateX(-1.5%)}.curtain.tearing .ch.r{transform:translateX(1.5%)}
+.curtain.torn .ch.l{transform:translateX(-62%) rotate(-2deg);transform-origin:0 0}.curtain.torn .ch.r{transform:translateX(62%) rotate(2deg);transform-origin:100% 0}
+.curtain .cc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4rem;padding:1.5rem;text-align:center;transition:opacity .5s}
+.curtain.tearing .cc{opacity:0}
+.curtain .ct{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:1.35rem;line-height:1.45;color:#ffe4a3;text-shadow:0 2px 6px rgba(0,0,0,.6);max-width:30rem}
+.veil.open{height:9rem}
+/* Spirale */
+.spiral{position:relative;width:19rem;max-width:100%;height:13rem;margin:0 auto}
+.spiral .ring{position:absolute;inset:1.6rem 3.8rem;border:2px dashed var(--line);border-radius:50%;animation:spin 7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.spiral .nd{position:absolute;padding:.4rem .8rem;border-radius:.7rem;background:var(--card2);border:1px solid var(--line);font-weight:600;font-size:.9rem;transition:all .3s}
+.spiral .n0{top:0;left:50%;transform:translateX(-50%)}.spiral .n1{right:0;top:50%;transform:translateY(-50%)}.spiral .n2{bottom:0;left:50%;transform:translateX(-50%)}.spiral .n3{left:0;top:50%;transform:translateY(-50%)}
+.spiral .nd.on{background:rgba(255,110,90,calc(.35 + var(--heat,0)*.55));border-color:#ff8f86}
+.spiral .sc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:.85rem;color:var(--muted);text-align:center}
+.spiral.stop .nd{opacity:.2;filter:blur(1px)}.spiral.stop .ring{animation-play-state:paused;opacity:.15}
+.spiral.stop .sc svg{filter:drop-shadow(0 0 1rem rgba(var(--glowc),.9))}
+/* Umarmung */
+.emb{position:relative;height:11rem;max-width:26rem;width:100%;margin:0 auto}
+.emb .dad{position:absolute;left:50%;bottom:0;transform:translateX(-10%)}
+.emb .kid{position:absolute;left:8%;bottom:0;transition:transform 1.3s cubic-bezier(.4,0,.2,1)}
+.emb.held .kid{transform:translate(9.5rem,-2.6rem)}
+.emb .tear{transition:opacity .8s}.emb.held .tear{opacity:0}
+.emb .eglow{position:absolute;left:50%;top:50%;width:1rem;height:1rem;border-radius:50%;transform:translate(-30%,-50%);background:radial-gradient(circle,rgba(var(--glowc),.75),transparent 70%);transition:all 1.4s}
+.emb.held .eglow{width:16rem;height:16rem}
+/* Scutum */
+.scut .o line{stroke:var(--line);stroke-width:3}.scut .i line{stroke:var(--line);stroke-width:3;stroke-dasharray:4 4}
+.scut g text{fill:var(--muted);font-size:13px;text-anchor:middle;paint-order:stroke;stroke:var(--bg1);stroke-width:4px}
+.scut .o.on line{stroke:#ff8f86}.scut .o.on text{fill:#ff8f86}
+.scut .i.on line{stroke:var(--acc);stroke-dasharray:none}.scut .i.on text{fill:var(--acc)}
+.scut .god circle{fill:var(--acc);stroke:var(--acc2);stroke-width:3}.scut .god text{fill:var(--accInk);font-size:15px;font-weight:700;stroke:none}
+.scut .node text{stroke:none}
+/* Zweite Meile */
+.mile{position:relative;padding:2.4rem 0 .4rem}
+.mile .trk{display:flex;gap:.4rem}
+.mile .seg{flex:1;height:.9rem;border-radius:999px;background:var(--card2);overflow:hidden}
+.mile .seg i{display:block;height:100%;width:0;border-radius:999px}
+.mile .s1 i{width:100%;background:var(--muted)}
+.mile .s2 i{background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width 2s ease-in-out;box-shadow:0 0 1rem rgba(var(--glowc),.8)}
+.mile.go .s2 i{width:100%}
+.mile .walker{position:absolute;top:.6rem;left:calc(50% - .9rem);width:1.6rem;height:1.6rem;border-radius:50%;background:var(--acc2);box-shadow:0 0 1rem rgba(var(--glowc),.8);transition:left 2s ease-in-out}
+.mile.go .walker{left:calc(100% - 1.6rem)}
+.mile .labs{display:flex;margin-top:.5rem;font-size:.85rem;color:var(--muted)}
+.mile .labs span{flex:1;text-align:center}
+.mile.go .l2{color:var(--acc);font-weight:700}
+/* Abschriften */
+.copies{display:grid;grid-template-columns:repeat(8,1fr);gap:.45rem}
+.copies .cp{display:flex;flex-direction:column;align-items:center;gap:.1rem;padding:.35rem .1rem;border-radius:.7rem;background:var(--card);border:1px solid var(--line);color:var(--acc);transition:all .6s}
+.copies .cp span{font-size:.68rem;color:var(--muted)}
+.copies .cp.fake{color:#ff8f86;border-color:#ff8f86;background:rgba(255,120,100,.15);transform:scale(1.08)}
+.copies.cmp .cp:not(.fake){border-color:var(--acc);box-shadow:0 0 .6rem rgba(var(--glowc),.35)}
+@media (max-width:700px){.copies{grid-template-columns:repeat(4,1fr)}}
+/* Säulen */
+.temple{max-width:26rem;width:100%;margin:0 auto}
+.temple .roof{height:3.2rem;background:linear-gradient(var(--acc2),var(--acc));clip-path:polygon(50% 0,100% 100%,0 100%);display:flex;align-items:flex-end;justify-content:center;padding-bottom:.35rem}
+.temple .roof span{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-weight:700;color:var(--accInk);font-size:1rem}
+.temple .cols{display:grid;grid-template-columns:repeat(6,1fr);gap:.4rem;padding:0 .6rem;margin-top:.2rem}
+.temple .col{height:7rem;border-radius:.3rem .3rem 0 0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 4px,rgba(255,255,255,.12) 4px 8px);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;transition:all .4s}
+.temple .col span{writing-mode:vertical-rl;transform:rotate(180deg);font-size:.8rem;font-weight:700;color:var(--muted)}
+.temple .col.on{background:linear-gradient(90deg,#c9963a,#f2c25b 50%,#c9963a);border-color:var(--acc)}
+.temple .col.on span{color:var(--accInk)}
+.temple .col.cur{box-shadow:0 0 1rem rgba(var(--glowc),.7)}
+.temple .base{height:.7rem;background:var(--acc);border-radius:.2rem;margin-top:.1rem}
+.temple.all .roof{filter:drop-shadow(0 0 .8rem rgba(var(--glowc),.8))}
+/* Zeitabstand */
+.gap{display:flex;flex-direction:column;gap:.55rem}
+.grow{display:grid;grid-template-columns:9.5rem 1fr 5.5rem;gap:.6rem;align-items:center;text-align:left;padding:.55rem .7rem;border-radius:.8rem;border:1px solid var(--line);background:var(--card)}
+.grow .gn{font-size:.9rem;font-weight:600}
+.grow .gb{height:.9rem;background:var(--card2);border-radius:999px;overflow:hidden}
+.grow .gb i{display:block;height:100%;width:0;background:var(--muted);border-radius:999px;transition:width 1.2s ease-out}
+.grow.hi .gb i{background:var(--acc);box-shadow:0 0 .7rem rgba(var(--glowc),.8)}
+.grow .gv{font-size:.85rem;color:var(--muted);text-align:right}
+.grow.hi.open .gv{color:var(--acc);font-weight:700}
+/* mehr-Hinweis */
+#app{position:relative}
+.more{position:absolute;left:50%;bottom:4.6rem;transform:translateX(-50%);padding:.3rem .9rem;border-radius:999px;background:var(--acc);color:var(--accInk);font-weight:700;font-size:.8rem;box-shadow:0 .3rem 1rem rgba(0,0,0,.4);z-index:5;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translate(-50%,-3px)}}
+/* ganzer Bildschirm wird hell */
+#app{color:var(--ink)}
+#app::before{content:'';position:absolute;inset:0;pointer-events:none;z-index:0;opacity:calc(var(--lift,0)*3);background:radial-gradient(circle at 50% 100%,#fffaf0 0%,#fbe6b0 calc(var(--lift,0)*50%),#efc46a calc(var(--lift,0)*95%),rgba(239,196,106,0) calc(var(--lift,0)*125% + 1%))}
+#app>header,#app>main,#app>footer{position:relative;z-index:1}
+#app.dawn::before{transition:opacity 1.4s ease-out}
+#app.lit .dark{background:transparent;border-color:rgba(80,55,15,.25)}
+#app.lit .emb svg circle,#app.lit .emb svg path:not(.tear){fill:#7a5a2a}
+#app.lit .veil.open{box-shadow:0 0 2.5rem rgba(255,255,255,.9)}
+#app.lit{--ink:#2b2110;--muted:#6b5a3a;--line:rgba(80,55,15,.28);--card:rgba(255,255,255,.4);--card2:rgba(255,255,255,.6);--acc:#a8691a;--accInk:#fff}
+#app.lit1 .sliderlab,#app.lit1 .meters{color:#4a3510}
+#app.lit1 .sliderlab{color:#8a5a12 !important;text-shadow:0 0 1.5rem rgba(255,255,255,.9)}
+#app.lit1 footer .nav:not(.primary){color:#4a3510;border-color:rgba(80,55,15,.35)}
+#app.lit .formula{color:#8a5a12;text-shadow:0 0 1.5rem rgba(255,255,255,.9)}
+#app h2,#app .txt,#app blockquote{transition:color .5s}
+.sliderlab{padding:1.6rem 0;transition:transform .2s}
+/* Blumen */
+.blooms{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.bloom{position:relative;display:flex;flex-direction:column;align-items:center;gap:.35rem;padding:.6rem .3rem .7rem;border-radius:1rem;background:var(--card);border:1px solid var(--line);text-align:center;transition:border-color .6s,background .6s}
+.bloom .flower{position:relative;width:5.4rem;height:5.4rem;margin-top:.2rem}
+.bloom .stem{position:absolute;left:50%;top:3.4rem;width:3px;height:2.6rem;margin-left:-1.5px;background:#5f8a4a;border-radius:2px}
+.bloom .petal{position:absolute;left:50%;top:50%;width:1.45rem;height:2.5rem;margin:-2.5rem 0 0 -.725rem;transform-origin:50% 100%;border-radius:50% 50% 45% 45%/62% 62% 38% 38%;background:linear-gradient(#6f9a55,#4e7a3c);transform:rotate(calc(var(--a)*.06 - 12deg)) scale(.62,.7);transition:transform 1.3s cubic-bezier(.3,1.4,.5,1),background 1s}
+.bloom .core{position:absolute;left:50%;top:50%;width:1.3rem;height:1.3rem;margin:-.65rem 0 0 -.65rem;border-radius:50%;background:radial-gradient(#fff3c8,#e2a640);transform:scale(0);transition:transform .9s .4s cubic-bezier(.3,1.6,.5,1)}
+.bloom.open .petal{transform:rotate(var(--a)) scale(1);background:linear-gradient(#fff4d6,#f2c25b)}
+.bloom.open .core{transform:scale(1)}
+.bloom.open{border-color:var(--acc);background:var(--card2);box-shadow:0 0 1.4rem rgba(var(--glowc),.25)}
+.bloom b{font-size:.95rem;line-height:1.2;margin-top:.4rem}
+.bloom .bt{font-size:.85rem;line-height:1.3;color:var(--ink);opacity:0;max-height:0;overflow:hidden;transition:opacity .8s .6s,max-height .8s}
+.bloom.open .bt{opacity:1;max-height:5rem}
+.bloom:not(.open) b{color:var(--muted)}
+.bloom.wait{opacity:.4;cursor:default}
+.bloom.next{animation:budpulse 2s ease-in-out infinite}
+@keyframes budpulse{50%{box-shadow:0 0 0 .3rem rgba(var(--glowc),.25)}}
+@media (max-width:700px){.bloom .flower{width:4.4rem;height:4.4rem}.bloom .petal{width:1.2rem;height:2.05rem;margin:-2.05rem 0 0 -.6rem}.bloom .stem{top:2.9rem}}
+/* Übersicht */
+.map{margin:auto;width:100%;max-width:70rem;display:flex;flex-direction:column;gap:.9rem}
+.map h1{font-size:2.3rem;font-weight:600;line-height:1.1}
+.map .lead{font-size:1rem;line-height:1.5;color:var(--muted);max-width:52rem}
+.part{display:flex;flex-direction:column;gap:.45rem}
+.part h3{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(9.6rem,1fr));gap:.5rem}
+.tile{text-align:left;border-radius:.85rem;padding:.55rem .7rem;min-height:3.9rem;display:flex;flex-direction:column;gap:.15rem;border:1px solid var(--line);transition:transform .2s,box-shadow .2s;position:relative}
+.tile:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 .4rem 1rem rgba(0,0,0,.25)}
+.tile .tn{font-size:.68rem;font-weight:800;letter-spacing:.1em;opacity:.75}
+.tile .tt{font-size:.86rem;line-height:1.2;font-weight:600}
+.tile .st{position:absolute;top:.35rem;right:.45rem;line-height:0}
+.tile:disabled .st{opacity:.8}
+.tile.next .st svg{animation:budpulse2 2s ease-in-out infinite}
+@keyframes budpulse2{50%{transform:scale(1.15)}}
+.tile.dn .st svg{filter:drop-shadow(0 0 4px rgba(242,194,91,.7))}
+.tile.p1{background:linear-gradient(160deg,#1f3260,#15213f);color:#eef1f8;border-color:#33477a}
+.tile.p2{background:linear-gradient(160deg,#1f3260,#15213f);color:#eef1f8;border-color:#33477a}
+.tile.next{box-shadow:0 0 0 2px var(--acc),0 0 1.2rem rgba(var(--glowc),.5)}
+.tile:disabled{opacity:.55;cursor:not-allowed}
+.tile.dn .st{color:#3f9b5a}
+.maprow{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+.reset{font-size:.75rem;color:var(--muted);text-decoration:underline}
+.end .refl{display:flex;flex-direction:column;gap:.6rem;max-height:52vh;overflow:auto}
+.end .refl div{background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:.6rem .9rem}
+.end .refl b{display:block;font-size:.78rem;color:var(--acc);letter-spacing:.05em}
+.free{font-size:.7rem;padding:.15rem .5rem;border-radius:999px;background:var(--acc);color:var(--accInk);font-weight:700}
+@media (max-width:700px), (max-height:620px){
+  html{font-size:14px}
+  header{padding:.35rem .7rem;min-height:2.6rem;gap:.5rem}
+  main{padding:.6rem .9rem}
+  footer{height:3.5rem;padding:.4rem .8rem}
+  .nav{padding:.5rem 1rem}.nav.primary{min-width:7rem}
+  .more{bottom:4rem}
+  .slide{gap:.6rem}
+  .txt{font-size:1rem;line-height:1.42}
+  blockquote{font-size:1.02rem}
+  .after{padding:.6rem .8rem;font-size:.95rem}
+  .card{min-height:3.6rem;padding:.6rem .75rem}
+  .title h1{font-size:2rem}.title .intro{font-size:1.1rem}.emblem{width:5rem;height:5rem}.emblem svg{width:3rem;height:3rem}
+  .dark{height:9rem}.compass{width:9rem;height:9rem}.crossbox{height:10rem;transform:scale(.85)}
+  .field{height:9rem}canvas.lake{height:10rem}.wall{height:8rem}.pebbles{height:9rem}
+  .bowl{width:12rem;height:7.5rem}.veil{height:8rem}.emb{height:9rem}.spiral{height:11rem}
+  .temple .col{height:5.5rem}.panel{min-height:0}
+  .scalebox{height:8.4rem}.scalebox .post{height:6.6rem}.opt{padding:.5rem .8rem}
+  .grow{grid-template-columns:6.5rem 1fr 4.6rem;gap:.4rem;padding:.5rem}
+}
+@media (max-width:700px){
+  html{font-size:14px}
+  .pp{display:none}
+  h2 small{display:none}
+  body{overflow:auto}
+  h2{font-size:1.5rem}.title h1{font-size:2.2rem}
+  .cards{grid-template-columns:1fr 1fr}
+  .moods{grid-template-columns:repeat(4,1fr)}
+  .cards .card:last-child:nth-child(odd){grid-column:1/-1}
+  .nav{padding:.6rem 1rem}
+  .match{grid-template-columns:1fr 1fr;gap:.45rem .6rem}
+  .trin{grid-template-columns:1fr}.trin svg{max-width:13rem;margin:0 auto}
+  .scene{grid-template-columns:1fr}.scene svg{margin:0 auto;width:7rem}
+  .dots{max-width:40%}
+  header .crumb{font-size:.75rem}
+  .tl .lab{font-size:.7rem}.tl .lab span{display:none}
+  .scalebox .beamw{width:16rem;left:calc(50% - 8rem)}
+  .pan{width:6.5rem}.pan.l{left:-3.25rem}.pan.r{right:-3.25rem}
+}
+@media print{header,footer,.maprow .btn{display:none}body{overflow:visible}#app{display:block;height:auto}}
+
+</style>
+</head>
+<body class="licht">
+<div id="app">
+<header><button class="hbtn" id="home">☰ Übersicht</button><div class="crumb" id="crumb"></div><div class="dots" id="dots"></div></header>
+<main id="stage"></main>
+<footer><button class="nav" id="prev">← Zurück</button><span class="hint" id="hint"></span><button class="nav primary" id="next">Weiter →</button></footer>
+</div>
+<script>
+(function(){
+function Q(t, r){ return '<blockquote>„' + t + '“<cite>' + r + '</cite></blockquote>'; }
+function T(intro){ return {type:'title', intro:intro}; }
+function P(t){ return '<p>' + t + '</p>'; }
+var L = 'Das verborgene Licht', F = 'Friede des Herzens', DR = 'Die Dreifaltigkeit', KI = 'Künstliche Intelligenz und Menschheit';
+var TAP = 'Tippe alle Karten an.', ROWS = 'Tippe alle Zeilen an.', PICK = 'Wähle eine Antwort.', NOTE = 'Tippe ein Bild an.';
+
+window.STATIONS = [
+/* ================= TEIL I ================= */
+{part:1, t:'Die einfache Formel', src:L + ' · Vorwort und Kapitel 1', gr:true, slides:[
+  T('Ein Satz, der das Herz befreit.'),
+  {type:'feelings', h:'Was schwer macht', task:'Tippe alle Begriffe an.',
+   text:P('Diese Zustände kennen viele. Sie verlieren ihre Macht, wenn wir uns Jesus liebend zuwenden.'),
+   items:['leere Begierden','Abgekoppeltsein','Frustration','Traurigkeit','Hilflosigkeit','Sinnlosigkeit'],
+   after:'<div class="formula">„Jesus Christus, ich liebe Dich!“</div>'},
+  {type:'slider', h:'Je – desto', task:'Zieh den Regler ganz nach rechts.', left:'Liebe zu Jesus',
+   text:Q('Je mehr ich Jesus liebe, desto erfüllter wird mein Leben.', L),
+   after:'Für mich ist das keine Theorie, sondern Erfahrung.'},
+  {type:'choice', h:'Was ist Glaube für dich?', task:PICK,
+   q:'Was ist Glaube für dich gerade am ehesten?',
+   opts:['eine Tradition','gute Werte','eine offene Frage','eine Beziehung'], ok:3,
+   fb:'Für mich ist Glaube Beziehung – zu Jesus Christus, der lebt und da ist.'},
+  {type:'reveal', gr:true, h:'Die Leitplanke', task:TAP, cols:2,
+   text:Q('Alles, was ihr von anderen erwartet, das tut auch ihnen!', 'Mt 7,12'),
+   cards:[{t:'Die Goldene Regel', b:'Sie fasst das ganze Gesetz in einem Satz.'},{t:'Die Prüffrage', b:'Wie würde ich handeln, wenn ich mir zusehen könnte?'}],
+   after:'Wo sie zum Tragen kommt, siehst du oben die goldene Waage.'},
+  {type:'reflect', h:'Wo stehst du?', task:NOTE,
+   prompt:'Was suchst du auf diesem Weg?'}
+]},
+{part:1, t:'Wer ist Jesus?', src:L + ' · Kapitel 1', slides:[
+  T('Gott und Mensch zugleich.'),
+  {type:'contrast', h:'Gott und Mensch', task:ROWS,
+   text:P('In Jesus wird Gott Mensch – ohne aufzuhören, Gott zu sein.'),
+   heads:['Jesus als Gott','Jesus als Mensch'],
+   rows:[['nicht aus Raum und Zeit gemacht','kennt Hunger und Durst'],['eines Wesens mit dem Vater','hat geweint und geliebt'],['der Schöpfer selbst','hat Gottesferne durchlebt']],
+   after:'Der ferne Gott wird uns ganz nah – weil er uns liebt.'},
+  {type:'bloom', h:'Erlösung heißt Freiheit', task:'Tippe alle drei Knospen an.',
+   items:[{t:'frei von Schuld', b:'Er hat sie auf sich genommen.'},{t:'frei von Angst', b:'Er steht uns jetzt bei.'},{t:'frei vom Tod', b:'Das Grab blieb nicht verschlossen.'}]},
+  {type:'reveal', h:'Warum das Kreuz?', task:TAP, cols:2,
+   text:P('Jesus wurde gekreuzigt, obwohl er ohne Schuld war.'),
+   cards:[{t:'Der Anlass', b:'Er sagte offen, dass er Gott ist.'},{t:'Der Sinn', b:'Er nahm das Urteil auf sich, das mir galt.'},{t:'Nicht das Ende', b:'Er ist auferstanden und lebt.'},{t:'Die offene Tür', b:'„Ich bin das Tor“ (Joh 10,9).'}],
+   after:Q('Ich bin der Weg und die Wahrheit und das Leben.', 'Joh 14,6')},
+  {type:'veil', h:'Der Vorhang zerreißt', task:'Tippe auf den Knopf.', btn:'Jesus stirbt am Kreuz', inner:'Der Weg zu Gott ist offen.',
+   ctext:'Ein schwerer Vorhang trennte im Tempel das Allerheiligste ab. Nur der Hohepriester durfte hinein – einmal im Jahr.',
+   after:'„Der Vorhang im Tempel zerriss von oben bis unten“ (Mt 27,51). Durch Jesus haben wir Zugang zum Vater (Eph 2,18).'}
+]},
+{part:1, t:'Gerecht und liebend', src:L + ' · Kapitel 2', slides:[
+  T('Ein Gott – im Alten wie im Neuen Testament.'),
+  {type:'contrast', h:'Ein Gott – zwei Testamente?', task:ROWS,
+   text:P('Oft heißt es: Im Alten Testament straft Gott, im Neuen ist er nur lieb.'),
+   heads:['das verbreitete Bild','der genauere Blick'],
+   rows:[['Altes Testament: nur Strafe','„Mit ewiger Liebe habe ich dich geliebt“ (Jer 31,3)'],['Neues Testament: nur Milde','Jesus spricht vom Gericht (Mt 12,36)']],
+   after:'Es ist derselbe Gott – gerecht und liebend.'},
+  {type:'reveal', h:'Ein Gott, der Nein sagt', task:TAP, cols:2,
+   text:P('Gott ist nicht schwach, sondern fürsorglich. Darum sagt er Nein, wenn etwas zu weit geht.'),
+   cards:[{t:'Die Sintflut', b:'Die Erde war voller Gewalt (Gen 6,11).'},{t:'Sodom', b:'Zehn Gerechte hätten genügt (Gen 18,32).'},{t:'Ägypten', b:'Ein Volk wurde versklavt (Ex 7–12).'},{t:'Die Propheten', b:'Auch Israel wird nicht geschont (Am 5,24).'}],
+   after:'Ohne Gerechtigkeit hätten die Opfer keinen Trost.'},
+  {type:'reveal', h:'Gerecht und liebend', task:TAP, cols:2,
+   cards:[{t:'unendlich gerecht', b:'Keine Schuld wird übersehen.'},{t:'unendlich liebend', b:'Seine Liebe ist tiefer als unser Versagen.'}],
+   after:'Wie passt das zusammen?'},
+  {type:'father', h:'Das Kind vor dem Vater', task:'Probiere aus, bis beide Anzeigen voll sind.',
+   text:P('Du hast das Spielzeug deines Bruders zerstört und kannst nichts ersetzen. Was kann der Vater tun? (Bild nach Sam Shamoun)'),
+   opts:[{t:'Er sagt: „Schon gut.“', g:12, l:100, fb:'Liebevoll – aber nicht gerecht.'},
+         {t:'Du musst selbst zahlen.', g:100, l:12, fb:'Gerecht – aber du kannst es nicht.'},
+         {t:'Er spricht dich frei und zahlt selbst.', g:100, l:100, ok:true, fb:'<b>Gerecht und liebend.</b> So verstehe ich das Kreuz.'}]},
+  {type:'cross', h:'Wo sich beides begegnet', task:'Führe die beiden Balken zusammen.', v:'Gerechtigkeit', hz:'Liebe',
+   text:P('Die Gerechtigkeit fordert Sühne – die Liebe trägt sie selbst.'),
+   after:Q('Er hat den, der keine Sünde kannte, für uns zur Sünde gemacht.', '2 Kor 5,21')},
+  {type:'spiral', h:'Die Spirale der Rache', task:'Unterbrich die Schleife.', items:['Unrecht','Rache','Gegenrache','Eskalation'], btn:'Das Kreuz unterbricht',
+   text:P('Unbezahlte Schuld wird oft zu Rache – eine Endlosschleife. Aus eigener Kraft kommt niemand heraus.'),
+   after:'Christus wirft die Gewalt nicht zurück, er nimmt sie auf. „Gnade ist der Stopp der Explosion, nicht die Belohnung des Brandstifters.“'}
+]},
+{part:1, t:'Kein Fußabtreter', src:L + ' · Kapitel 2 und ' + F + ' · Kapitel 14', gr:true, slides:[
+  T('Eine Liebe, die nicht alles erduldet.'),
+  {type:'reveal', h:'Ein Missverständnis', task:TAP,
+   text:P('Oft heißt es, Christen müssten sich alles gefallen lassen. Die Bibel sieht das anders.'),
+   cards:[{t:'Das Schwert', b:'„Steck es in die Scheide“ – nicht: wirf es weg (Joh 18,11).'},{t:'Die andere Wange', b:'befreit aus der Rache – nicht aus der Würde (Mt 5,39).'},{t:'Paulus', b:'lässt sich von Soldaten schützen (Apg 23).'}],
+   after:'Wie Gott Nein sagt, dürfen auch wir Nein sagen.'},
+  {type:'contrast', h:'Beides gehört zusammen', task:ROWS,
+   heads:['Kränkung tragen','Leben schützen'],
+   rows:[['Beleidigung nicht mit Hass beantworten','eingreifen, wenn Leben bedroht ist'],['der Rache entkommen','bei Unrecht nicht wegsehen']]},
+  {type:'reveal', h:'Sanftmut ist Stärke', task:TAP, cols:2,
+   text:Q('Selig die Sanftmütigen.', 'Mt 5,5'),
+   cards:[{t:'Praus', b:'So nannten die Griechen ein starkes Schlachtross, das sich führen lässt.'},{t:'Keine Schwäche', b:'Sanftmut heißt, die Kraft in der Hand zu haben.'}]},
+  {type:'reveal', gr:true, h:'Die Goldene Regel prüft', task:TAP,
+   text:P('Was würde ich mir an Stelle des anderen wünschen?'),
+   cards:[{t:'Wenn ich respektlos bin …', b:'… bräuchte ich eine klare Grenze.'},{t:'Wenn mir Unrecht geschieht …', b:'… soll niemand wegsehen.'},{t:'„… wie dich selbst“', b:'Auch meine Würde gehört dazu.'}],
+   after:'Wer sich zum Fußabtreter macht, verletzt die Goldene Regel selbst.'},
+  {type:'reveal', h:'Die Perlen schützen', task:TAP, cols:2,
+   text:Q('Werft eure Perlen nicht vor die Säue.', 'Mt 7,6'),
+   cards:[{t:'Die Perlen', b:'Wärme, Vertrauen, Offenheit, Liebe zu Jesus.'},{t:'Notwehr der Seele', b:'Sie gehören nicht in zerstörerische Kontakte.'}]},
+  {type:'reveal', gr:true, h:'Wann darf ich gehen?', task:TAP,
+   text:P('Drei ehrliche Fragen nach der Goldenen Regel:'),
+   cards:[{t:'Würde', b:'Will ich nur geduldet sein?'},{t:'Vertrauen', b:'Will ich gespielte Freundschaft?'},{t:'Lebenswege', b:'Soll jemand gegen seinen Weg bei mir bleiben?'}],
+   after:'Loslassen kann Freiheit sein. Das Band der Ehe aber ist unauflöslich (Mt 19,6).'},
+  {type:'choice', h:'Vergeben – und gehen?', task:PICK,
+   q:'Muss der Kontakt bleiben, wenn man vergeben hat?',
+   opts:['Ja','Nein','Kommt darauf an'], ok:1,
+   fb:'Vergeben muss man immer. Aber man darf eine Brücke abbauen, die nicht mehr trägt.'},
+  {type:'contrast', h:'Wie man geht', task:ROWS,
+   heads:['abrechnen','freigeben'],
+   rows:[['mit lautem Streit','ruhig'],['mit Rache','ohne Bitterkeit'],['schlechtmachen','Gott überlassen']],
+   after:'Wir schützen den Acker, damit der Schatz sicher bleibt.'}
+]},
+{part:1, t:'Gott ist Beziehung', src:L + ' · Kapitel 2 und ' + DR, slides:[
+  T('Ein Gott in drei Personen.'),
+  {type:'trinity', h:'Vater, Sohn und Geist', task:'Tippe alle drei Punkte an.',
+   text:P('Nicht drei Götter – sondern ein Gott in drei Personen.'),
+   nodes:[{n:'Vater', full:'Der Vater', b:'Die Quelle: Ruhe, Freude, Licht. „Er jubelt über dich“ (Zef 3,17).'},{n:'Sohn', full:'Der Sohn', b:'Jesus Christus, eines Wesens mit dem Vater.'},{n:'Geist', full:'Der Heilige Geist', b:'Eigene Person – und Band der Liebe zwischen beiden.'}]},
+  {type:'reveal', h:'Keine drei Masken', task:TAP, cols:2,
+   text:P('Gott zeigt sich nicht abwechselnd in drei Masken.'),
+   cards:[{t:'Masken reden nicht miteinander', b:'Jesus aber betet zum Vater.'},{t:'Drei wirkliche Personen', b:'und doch ein Gott, eine Liebe.'}]},
+  {type:'reveal', h:'Der Geist als Licht', task:TAP, cols:2, glow:true,
+   text:Q('In deinem Lichte schauen wir das Licht.', 'Ps 36,10'),
+   cards:[{t:'Wie Sonnenlicht', b:'Man sieht es nicht – aber durch es alles.'},{t:'Er öffnet den Blick', b:'für die Liebe von Vater und Sohn.'}],
+   after:'Der Vater ist die Quelle, der Sohn die Brücke, der Geist das Licht.'},
+  {type:'reveal', h:'Bei der Taufe Jesu', task:TAP, cols:3,
+   text:P('Bei der Taufe im Jordan zeigen sich alle drei (Mt 3,16–17).'),
+   cards:[{t:'Die Stimme', b:'der Vater'},{t:'Die Taube', b:'der Geist'},{t:'Der Getaufte', b:'der Sohn'}],
+   after:'In der Taufe werden auch wir in diese Liebe hineingenommen (Mt 28,19).'},
+  {type:'reveal', h:'Gott ist die Liebe', task:TAP, cols:2,
+   text:P('„Lasst uns Menschen machen“ (Gen 1,26) – Gott spricht in der Mehrzahl.'),
+   cards:[{t:'Gott brauchte uns nicht,', b:'um lieben zu können.'},{t:'In ihm selbst ist Liebe', b:'zwischen Vater, Sohn und Geist.'}],
+   after:'In Gott war Liebe, ehe es etwas zu lieben gab.'}
+]},
+{part:1, t:'Warum ich glaube', src:L + ' · Kapitel 3', gr:true, slides:[
+  T('Ein selbst gegangener Weg.'),
+  {type:'reveal', h:'Begegnungen', task:TAP,
+   text:P('Ich glaube, weil mein Leben von Begegnungen mit Gott durchzogen ist.'),
+   cards:[{t:'Stille Antworten', b:'„Geh diesen Weg, vertraue mir.“'},{t:'Plötzlicher Friede', b:'ohne dass ich ihn machen musste.'},{t:'Helles Leuchten', b:'in stillen Momenten.'}],
+   after:'„Dieses Vertrauen hat mich nie enttäuscht.“'},
+  {type:'reveal', gr:true, h:'Die Regel aller Regeln', task:TAP, cols:2,
+   text:P('Als Jugendlicher suchte ich eine Formel für ein gutes Leben. Ich fand die Goldene Regel.'),
+   cards:[{t:'Darum glaube ich', b:'Die Beziehung zu Gott tut gut – ich wünsche sie jedem.'},{t:'Darum dränge ich nicht', b:'Ich will ja auch nicht gezwungen werden.'}]},
+  {type:'hold', h:'Wenn Ruhe nicht genügt', task:'Halte den Knopf gedrückt.', label:'Jesus, ich liebe dich',
+   text:P('Manchmal reicht Ausruhen nicht. Dann sage ich Jesus, dass ich ihn liebe.'),
+   after:Q('Ich bin das Licht der Welt.', 'Joh 8,12')},
+  {type:'sort', h:'Ein Lernender', task:'Ordne alle Aussagen ein.',
+   text:P('Verändere, was du verändern kannst – lass, was außerhalb deiner Macht liegt.'),
+   bins:['kann ich ändern','liegt nicht bei mir'],
+   items:[['wie ich auf Kränkung antworte',0],['das Wetter',1],['ob ich um Verzeihung bitte',0],['was andere denken',1],['wie ich den Tag beginne',0],['die Vergangenheit',1]],
+   after:'„Ich versage täglich und werde täglich klüger.“'},
+  {type:'reflect', h:'Dein Blick', task:NOTE,
+   prompt:'Wann war in deinem Leben plötzlich Friede da?'}
+]},
+{part:1, t:'Spuren im Alten Testament', src:L + ' · Kapitel 4–6', slides:[
+  T('Hinweise auf Jesus – lange vor seiner Geburt.'),
+  {type:'reveal', h:'Der Versöhnungstag', task:TAP, cols:2,
+   text:P('Am Jom Kippur brachte man zwei Böcke vor Gott (Lev 16).'),
+   cards:[{t:'Der Opferbock', b:'Sühne vor Gott.'},{t:'Der Sündenbock', b:'trägt die Schuld fort.'}],
+   after:'Christus vereint beides in sich.'},
+  {type:'contrast', h:'Abraham und Isaak', task:ROWS,
+   text:P('Abraham sollte seinen Sohn opfern – Gott griff ein (Gen 22).'),
+   heads:['Isaak','Jesus'],
+   rows:[['trägt das Holz','trägt das Kreuz'],['Berg Moriah','Golgota, ganz in der Nähe'],['ein Widder stirbt für ihn','er stirbt wirklich – für uns']],
+   after:'Wo Isaak verschont blieb, gab Gott seinen eigenen Sohn.'},
+  {type:'timeline', h:'Ein roter Faden', task:'Tippe alle Punkte an.',
+   ev:[{x:3, n:'Abraham', d:'2. Jt. v. Chr.', t:'Ein Widder stirbt an Isaaks Stelle (Gen 22).', f:'Vorausbild des Kreuzes'},
+       {x:20, n:'David', d:'um 1000 v. Chr.', t:'„Mein Gott, warum hast du mich verlassen?“ (Ps 22).', f:'Jesus betet ihn am Kreuz'},
+       {x:38, n:'Jesaja', d:'um 700 v. Chr.', t:'Der Immanuel (Jes 7,14) und der leidende Knecht (Jes 53).', f:'Geburt und Leiden Jesu'},
+       {x:44, n:'Micha', d:'8. Jh. v. Chr.', t:'Der Herrscher kommt aus Betlehem (Mi 5,1).', f:'Geburtsort Jesu'},
+       {x:57, n:'Daniel', d:'ab 605 v. Chr.', t:'Einer wie ein Menschensohn mit den Wolken (Dan 7,13).', f:'Himmelfahrt'},
+       {x:70, n:'Sacharja', d:'um 520 v. Chr.', t:'Der König kommt auf einem Esel (Sach 9,9).', f:'Einzug in Jerusalem'},
+       {x:96, n:'Jesus', d:'um 30 n. Chr.', t:'Leben, Tod und Auferstehung.', f:'Erfüllung'}],
+   after:'Gott hat von Anfang an auf ihn hingewiesen.'}
+]},
+{part:1, t:'Die Liebe zwischen Mann und Frau', src:L + ' · Kapitel 7', slides:[
+  T('Teil des guten Plans Gottes.'),
+  {type:'reveal', h:'Von Gott gewollt', task:TAP,
+   text:P('Diese Liebe galt oft als verdächtig. Die Bibel sieht sie anders.'),
+   cards:[{t:'Mann und Frau', b:'von Gott geschaffen (Gen 1,27).'},{t:'Das Hohelied', b:'besingt diese Liebe zärtlich.'},{t:'Heilig', b:'in Hingabe und Treue.'}]},
+  {type:'reveal', h:'Ein tiefes Geheimnis', task:TAP, cols:2,
+   text:Q('Die zwei werden ein Fleisch sein.', 'Eph 5,31'),
+   cards:[{t:'Ein Bild', b:'für die Liebe Christi zu seiner Kirche.'},{t:'Liebe macht heil', b:'„Geh und sündige nicht mehr“ (Joh 8,11).'}]},
+  {type:'reveal', h:'Zwei kostbare Wege', task:TAP, cols:2,
+   text:Q('Stark wie der Tod ist die Liebe.', 'Hld 8,6'),
+   cards:[{t:'Die Ehe', b:'ein Sakrament – unauflöslich (Mt 19,6).'},{t:'Ehelos um Christi willen', b:'das Herz ungeteilt bei Gott.'}],
+   after:'Beide Wege kommen von Gott und führen zu ihm.'}
+]},
+{part:1, t:'Vom Leid', src:DR + ' · Kapitel 7 und 9', slides:[
+  T('Warum das Kind weint.'),
+  {type:'reveal', h:'Der Regen fällt auf alle', task:TAP, cols:2,
+   text:Q('Er lässt regnen über Gerechte und Ungerechte.', 'Mt 5,45'),
+   cards:[{t:'Leid fragt nicht nach Verdienst', b:'Wer leidet, ist nicht weniger geliebt.'},{t:'Du bist Gott nicht egal', b:'Seine Liebe trägt das Leid.'}]},
+  {type:'levels', plain:true, h:'Warum weint das Kind?', task:'Schau genauer hin.', btn:'Genauer hinschauen …',
+   text:P('Ein Kind hat sich das Knie aufgeschlagen.'),
+   levels:[{n:'Wegen des Schmerzes?', b:' Der wäre tragbar.'},{n:'Weil es sich allein fühlt.'},{n:'Weil es fürchtet, die Liebe zu verlieren.'}],
+   after:'Auch Jesus schreit am Kreuz über die Verlassenheit (Mt 27,46).'},
+  {type:'embrace', h:'Die Antwort des Vaters', task:'Tippe auf den Knopf.', btn:'Der Vater nimmt es auf den Arm',
+   text:P('Die Wunde ist kein Ausschluss. Sie ist der Grund, warum der Vater sich neigt.'),
+   after:'Das Bluten hört nicht auf – aber das Alleinsein.'},
+  {type:'reveal', h:'Nichts kann uns trennen', task:'Tippe auf die Karte.', cols:1,
+   cards:[{t:'Was kann uns scheiden von der Liebe Gottes?', b:'„Weder Tod noch Leben … nichts“ (Röm 8,38–39).'}]},
+  {type:'reveal', h:'Die Wunden bleiben', task:TAP, cols:2,
+   text:P('Wir müssen nicht makellos sein, um zu Gott zu kommen.'),
+   cards:[{t:'Thomas', b:'sieht die Wunden des Auferstandenen (Joh 20,27).'},{t:'Zarter, nicht stärker', b:'„Die Kraft vollendet sich in der Schwachheit“ (2 Kor 12,9).'}],
+   after:'Durch Risse fällt Licht.'},
+  {type:'contrast', h:'Warum Leid möglich ist', task:ROWS,
+   text:P('Eine Welt ohne jedes Risiko wäre eine ärmere Welt.'),
+   heads:['eine Welt ohne …','wäre auch ohne …'],
+   rows:[['Verlieren','Gewinnen'],['Unrecht','Gerechtigkeit'],['Scheitern','Gelingen']],
+   after:'Und in jeder Stufe ist Gott da.'},
+  {type:'reveal', h:'Hoffnung', task:TAP,
+   text:Q('Gott wird die Tränen von jedem Gesicht abwischen.', 'Jes 25,8'),
+   cards:[{t:'Leid ist real', b:'aber entmachtet.'},{t:'Es trennt uns nicht', b:'mehr von Gott.'},{t:'Am Ende', b:'wird es überwunden.'}]},
+  {type:'reflect', h:'Im Arm des Vaters', task:NOTE,
+   prompt:'Wo brauchst du gerade den Arm des Vaters?'}
+]},
+{part:1, t:'Das Licht der Welt', src:L + ' · Kapitel 8, 9 und Schlusswort', slides:[
+  T('Wenn ich an Jesus denke, spüre ich Licht.'),
+  {type:'reveal', h:'Was Licht tut', task:TAP, glow:true,
+   cards:[{t:'Es vertreibt die Dunkelheit', b:'auch die innere.'},{t:'Es schenkt Wärme', b:'Trost für das Herz.'},{t:'Es gibt Orientierung', b:'Nicht alles wird leicht – aber klar.'}],
+   after:Q('Das Volk, das im Dunkel lebt, sieht ein helles Licht.', 'Jes 9,1')},
+  {type:'pillars', h:'Worauf mein Glaube ruht', task:'Tippe alle sechs Säulen an.', roof:'Glaube',
+   text:'<p>Nicht nur auf Erfahrung – sondern auf festen Säulen.</p>',
+   items:[{n:'Orte', b:'Orte, Daten und Herrscher sind überprüfbar.'},{n:'Schriften', b:'Tausende alte Abschriften stimmen überein.'},{n:'Väter', b:'Die Kirchenväter zitieren die Schriften früh.'},{n:'Fremde', b:'Auch Tacitus, Josephus und der Talmud erwähnen Jesus.'},{n:'Zeugen', b:'Mehr als 500 sahen den Auferstandenen (1 Kor 15,6).'},{n:'Kirche', b:'„Auf diesen Felsen baue ich meine Kirche“ (Mt 16,18).'}]},
+  {type:'copies', h:'Keine Zentrale', task:'Versuche, eine Abschrift zu verändern.', btn:'Eine Abschrift heimlich ändern',
+   cities:['Rom','Alexandria','Antiochia','Ephesus','Korinth','Jerusalem','Karthago','Smyrna','Philippi','Thessalonich','Damaskus','Caesarea','Lyon','Edessa','Athen','Tarsus'],
+   text:'<p>Jede Gemeinde hatte ihre eigenen Abschriften – niemand konnte alle zugleich ändern.</p>',},
+  {type:'gap', h:'Wie nah an den Ereignissen?', task:'Tippe alle drei Zeilen an.',
+   text:'<p>Zeit zwischen dem Schreiben eines Werkes und der ältesten erhaltenen Abschrift (gerundet):</p>',
+   rows:[{n:'Platon', v:1250},{n:'Caesar, Gallischer Krieg', v:900},{n:'Neues Testament', v:40, hi:true}],
+   after:'Kein Werk der Antike ist so früh und so oft bezeugt.'},
+  {type:'reveal', h:'Die Zeugen starben für das, was sie sahen', task:TAP, cols:2,
+   cards:[{t:'Für eine Lüge stirbt man,', b:'wenn man sie für wahr hält.'},{t:'Die Jünger aber', b:'hatten ihn selbst gesehen und berührt (1 Joh 1,1).'}],
+   after:'Niemand gibt sein Leben für etwas, von dem er weiß, dass es erfunden ist.'},
+  {type:'choice', h:'Was hat Gewicht?', task:PICK,
+   q:'Was hat für dich das größte Gewicht?',
+   opts:['die alten Abschriften','die fremden Quellen','die Augenzeugen','eigene Erfahrung','noch unentschieden'], ok:2,
+   fb:'Für mich wiegt das Zeugnis der Jünger am schwersten.'},
+  {type:'reveal', h:'Zwei Orte der Begegnung', task:TAP, cols:2,
+   cards:[{t:'Die Eucharistie', b:'Christus ist wirklich gegenwärtig – Quelle und Höhepunkt.'},{t:'Das stille Gebet', b:'„Geh in deine Kammer … und bete“ (Mt 6,6).'}]},
+  {type:'reflect', h:'Schlusswort des ersten Teils', task:NOTE,
+   text:Q('Ich bin bei euch alle Tage bis zum Ende der Welt.', 'Mt 28,20'),
+   prompt:'Was ist dir im ersten Teil wichtig geworden?'}
+]},
+/* ================= TEIL II ================= */
+{part:2, t:'Der Schatz im Acker', src:F + ' · Vorwort und Kapitel 1', slides:[
+  T('Mitten im Alltag bricht etwas auf.'),
+  {type:'field', h:'Der Acker ist dein Leben', task:'Schau unter die Oberfläche.',
+   text:Q('Das Himmelreich gleicht einem Schatz, verborgen im Acker …', 'Mt 13,44'),
+   layers:['Arbeit','Beziehungen','Müdigkeit','Hoffnungen'], treasure:'Der Schatz liegt unter dem Gewöhnlichen.',
+   after:'Genau in deinem Alltag liegt er verborgen.'},
+  {type:'reveal', h:'Wie man ihn findet', task:TAP, cols:2,
+   cards:[{t:'Keine Leistung', b:'sondern ein Geschehen, ein Innehalten.'},{t:'Keine Flucht', b:'Die Steine bleiben – doch alles wiegt anders.'}],
+   after:'Der Schatz ist die Begegnung mit Jesus Christus.'},
+  {type:'pebbles', h:'In seiner Freude', task:'Lass alle Kieselsteine los.',
+   text:P('Wer einen Diamanten findet, hält keine Kieselsteine mehr fest.'),
+   items:['die ständige Sorge','immer Recht haben','Angst vor dem Urteil','alles kontrollieren'],
+   after:'Loslassen ist kein Verlust, sondern Folge einer Entdeckung.'},
+  {type:'reflect', h:'Ein anderer Besitzer', task:NOTE,
+   text:P('„Kein Getriebener mehr, sondern ein Beschenkter.“'),
+   prompt:'Welchen Kieselstein würdest du gern loslassen?'}
+]},
+{part:2, t:'Der Frieden des Herzens', src:F + ' · Kapitel 2 und 5', slides:[
+  T('Leiser als die Freude – aber mächtiger.'),
+  {type:'contrast', h:'Laut oder leise', task:ROWS,
+   text:P('Angst ist laut. Der Frieden des Herzens drängt sich nicht auf.'),
+   heads:['laut','Frieden des Herzens'],
+   rows:[['Angst schnürt den Magen zu','ein tiefes Aufatmen'],['Unruhe will erzwingen','die Spannung löst sich'],['ein Rausch erschöpft','der Frieden trägt']]},
+  {type:'compass', h:'Die Kompassnadel', task:'Tippe auf den Knopf.', btn:'Jesus, ich liebe dich.',
+   text:P('Das Prinzip des Friedens ist Beziehung: die aktive Liebe zu Jesus.'),
+   after:'Die zitternde Nadel findet ihren Pol.'},
+  {type:'choice', h:'Wenn Sorgen drücken', task:PICK,
+   q:'Was tust du meistens?',
+   opts:['grübeln','mich ablenken','darüber reden','mich an Gott wenden'], ok:3,
+   fb:'Weder grübeln noch verdrängen: sich Jesus zuwenden. Wir müssen den Frieden nicht machen – nur die Richtung ändern.'},
+  {type:'reveal', h:'Wenn alles fällt', task:TAP,
+   text:P('In der tiefsten Leere kommt Jesus leise.'),
+   cards:[{t:'eine Wärme', b:'aus keinem eigenen Vorrat'},{t:'ein Frieden', b:'ohne äußeren Grund'},{t:'ein Vertrauen', b:'gegen die Verzweiflung'}],
+   after:'Er bleibt, wenn wir antworten: indem wir ihn lieben.'},
+  {type:'cross', h:'Zwei Richtungen der Liebe', task:'Führe die beiden Balken zusammen.', v:'Gott lieben', hz:'den Nächsten lieben', btn:'Verbinden',
+   text:P('Gott lieben – und den Nächsten wie dich selbst.'),
+   after:'Die zweite Liebe wächst aus der ersten – als Frucht, nicht als Pflicht.'}
+]},
+{part:2, t:'Mehr als Regeln', src:F + ' · Kapitel 3 und 4', slides:[
+  T('Regeln erreichen nicht das Herz.'),
+  {type:'reveal', h:'Zäune', task:TAP, cols:2,
+   text:P('Regeln sind wie Zäune am Abgrund – gut, aber nicht genug.'),
+   cards:[{t:'„Du sollst nicht lügen.“', b:'Aber ist die harte Wahrheit gerade eine Waffe?'},{t:'„Hilf deinem Nächsten.“', b:'Aber stärkt deine Hilfe – oder bedrängt sie?'}],
+   after:'„Man kann makellos funktionieren – mit einem Herz aus Eis.“'},
+  {type:'contrast', h:'Buchstabe oder Herz', task:ROWS,
+   heads:['Gebot ohne Liebe','Gebot aus Liebe'],
+   rows:[['„Was muss ich tun?“','„Was entspricht der Liebe?“'],['aus Angst vor Strafe','aus Liebe zu Jesus'],['mahnt und fordert','führt']]},
+  {type:'reveal', h:'Die Gebote bleiben', task:TAP, cols:2,
+   text:P('Die Liebe erfüllt die Gebote mit Leben.'),
+   cards:[{t:'Sie gelten', b:'„Nicht aufheben, sondern erfüllen“ (Mt 5,17).'},{t:'Sie zeigen den Glauben', b:'„Wenn ihr mich liebt, haltet ihr meine Gebote“ (Joh 14,15).'}]},
+  {type:'mile', h:'Die größere Gerechtigkeit', task:'Geh die zweite Meile.', btn:'Die zweite Meile gehen', m1:'die erste Meile – das Gebot', m2:'die zweite Meile – aus Freude',
+   text:Q('Eure Gerechtigkeit muss weit größer sein als die der Schriftgelehrten.', 'nach Mt 5,20') + P('Das gelingt nur mit Liebe – sie geht die zweite Meile (Mt 5,41).'),
+   after:'Nicht für Lohn, sondern aus Freude am Weinberg des Herrn. „Einen fröhlichen Geber liebt Gott“ (2 Kor 9,7).'},
+  {type:'reveal', h:'Die Frage dreht sich um', task:'Tippe auf die Karte.', cols:1,
+   cards:[{t:'„Was bekomme ich von dir?“', b:'→ „Was dient deinem Wohl?“'}],
+   after:'Liebe lässt die Hände offen.'},
+  {type:'reflect', h:'Die ehrliche Prüffrage', task:NOTE,
+   text:P('Tue ich das aus Liebe – oder aus Angst, ihn zu verlieren?'),
+   prompt:'Wie fühlt sich diese Frage für dich an?'}
+]},
+{part:2, t:'Wann ich handle – und wann nicht', src:F + ' · Kapitel 6', gr:true, slides:[
+  T('Nicht jedes Tun ist Liebe – nicht jedes Lassen Weisheit.'),
+  {type:'reveal', gr:true, h:'Eine Waage', task:TAP, cols:2,
+   text:Q('Alles, was ihr wollt, dass euch die Menschen tun, das tut auch ihnen.', 'Mt 7,12'),
+   cards:[{t:'Kein Tausch', b:'nicht: Gutes gegen Gutes.'},{t:'Ein Perspektivwechsel', b:'Was würde ich mir an seiner Stelle wünschen?'}]},
+  {type:'scen', gr:true, h:'Drei Situationen', task:'Geh alle drei Situationen durch.',
+   text:P('Was würdest du tun?'),
+   labels:['schreiben','Raum geben','Klarheit zeigen'],
+   scen:[{s:'Du magst einen schüchternen Menschen und möchtest ihm schreiben.', ok:0, fb:'Würdest du dir wünschen, dass jemand den ersten Schritt macht? Dann bau die Brücke.'},
+         {s:'Du bist unruhig und willst eine Antwort erzwingen.', ok:1, fb:'Würdest du bedrängt werden wollen? Hier ist Schweigen die Liebe.'},
+         {s:'Das Vertrauen ist gebrochen – man könnte so tun, als wäre nichts.', ok:2, fb:'Würdest du in einer Lüge leben wollen? Hier ist Klarheit die Liebe.'}],
+   after:'Liebe hat viele Gesichter – auch das der Grenze.'},
+  {type:'reveal', gr:true, h:'Nur im Frieden', task:TAP, cols:2,
+   cards:[{t:'Aufgewühlt', b:'sehen wir nur unsere eigenen Wünsche.'},{t:'Im Frieden', b:'wird die Regel zum Kompass.'}],
+   after:'„Er schreibt nicht, weil er leer ist, sondern weil er überfließt.“'}
+]},
+{part:2, t:'Die Würde der Zeit', src:F + ' · Kapitel 7', slides:[
+  T('Das Gleichnis vom Sauerteig.'),
+  {type:'contrast', h:'Maschine oder Wachstum', task:ROWS,
+   text:P('Knopf drücken, Licht an – so funktioniert das Leben nicht.'),
+   heads:['Maschine','Wachstum'],
+   rows:[['sofort ein Ergebnis','Verwandlung im Verborgenen'],['mehr Druck','Vertrauen'],['am Halm ziehen','tief wurzeln']]},
+  {type:'dough', h:'Der Sauerteig', task:'Bring den Sauerteig ein – und lass ihn wirken.',
+   text:P('Eine Frau mengt Sauerteig unter das Mehl (Mt 13,33). Dann braucht es Geduld.')},
+  {type:'reveal', h:'Unser Teil', task:TAP, cols:4,
+   text:P('Einbringen ist unser Teil – dann beginnt das Vertrauen.'),
+   cards:[{t:'das gute Wort', b:'sagen'},{t:'die Liebe', b:'schenken'},{t:'das Vorbild', b:'leben'},{t:'die Wahrheit', b:'aussprechen'}],
+   after:'Was langsam wächst, wurzelt tief.'},
+  {type:'reflect', h:'Geduld', task:NOTE,
+   prompt:'Wo möchtest du gerade etwas beschleunigen, das Zeit braucht?'}
+]},
+{part:2, t:'Die Warnungen des Inneren', src:F + ' · Kapitel 8', slides:[
+  T('Keine Strafen, sondern Leitplanken.'),
+  {type:'reveal', h:'Das Gewissen', task:TAP, cols:2,
+   text:P('Im Innersten spricht eine Stimme, die wir uns nicht selbst geben.'),
+   cards:[{t:'Es spricht leise', b:'als Unruhe, als Zögern.'},{t:'Es will gebildet werden', b:'am Wort Gottes und an der Lehre der Kirche.'}]},
+  {type:'levels', h:'Drei Stufen der Warnung', task:'Geh alle drei Stufen durch.', btn:'Und wenn ich weitergehe …',
+   levels:[{n:'Unruhe', b:' Die Nadel flackert: „Stopp. Prüfe dich.“'},{n:'Bilder des Chaos', b:' Kälte, Kampf, Mauern – ein lautes Nein.'},{n:'Innere Leere', b:' Wir funktionieren, aber die Wärme fehlt.'}]},
+  {type:'reveal', h:'Was die Bilder bedeuten', task:TAP,
+   text:P('Wüste innere Bilder machen vielen Angst.'),
+   cards:[{t:'Kein Urteil', b:'über deinen Charakter.'},{t:'Eine Vorschau', b:'auf die Folgen, wenn du jetzt handelst.'},{t:'Ein Stoppschild', b:'das dich bewahrt.'}]},
+  {type:'contrast', h:'Was dann hilft', task:ROWS,
+   heads:['der Impuls','der Frieden'],
+   rows:[['trotzdem abschicken','nicht senden'],['jetzt entscheiden','warten, bis die Wärme zurückkehrt'],['sich verurteilen','„Jesus, ich liebe dich“']],
+   after:'Und wenn die Wärme trotz Zuwendung ausbleibt: Bleib treu – Gott ist da.'}
+]},
+{part:2, t:'Beobachtung und Schlussfolgerung', src:F + ' · Kapitel 9', slides:[
+  T('Was habe ich gesehen – und was daraus gemacht?'),
+  {type:'reveal', h:'Ein Foto ohne Unterschrift', task:TAP,
+   text:P('Erst unsere Unsicherheit schreibt etwas darunter.'),
+   cards:[{icon:'📷', t:'Jemand schweigt.', b:'Unsere Unterschrift: „Desinteresse“'},{icon:'📷', t:'Ein Blick geht ins Leere.', b:'Unsere Unterschrift: „Ablehnung“'},{icon:'📷', t:'Eine Antwort bleibt aus.', b:'Unsere Unterschrift: „Schuld“'}],
+   after:'Oft entsteht das Leid erst durch die Deutung.'},
+  {type:'sort', h:'Selbst ausprobieren', task:'Ordne alle Sätze ein.',
+   text:P('Beobachtung oder Deutung?'),
+   bins:['Beobachtung','Deutung'],
+   items:[['Sie hat zwei Tage nicht geantwortet.',0],['Sie hat kein Interesse mehr.',1],['Er hat nicht gelächelt.',0],['Er ist sauer auf mich.',1],['Der Kollege hat geschwiegen.',0],['Ich habe etwas falsch gemacht.',1]]},
+  {type:'idu', h:'Die Enge des Egos', task:'Wechsle die Richtung.', btn:'weg vom Ich – hin zum Du',
+   text:P('Die Enge kommt oft vom Kreisen um uns selbst.'),
+   after:'Wer auf Jesus schaut, tritt aus der Enge in die Weite.'}
+]},
+{part:2, t:'Fehler als Feinjustierung', src:F + ' · Kapitel 10 und ' + DR, slides:[
+  T('Rauschen ist Rückmeldung, kein Versagen.'),
+  {type:'radio', h:'Den Sender einstellen', task:'Stell den Sender klar ein.', target:98.6, msg:'Jesus, ich liebe dich.',
+   text:P('Rauscht das Radio, drehst du fein am Regler.'),
+   after:'So sind Fehler: eine kleine Korrektur der Richtung.'},
+  {type:'contrast', h:'Zwei Wege nach einem Fehler', task:ROWS,
+   heads:['Selbstverurteilung','sanfte Korrektur'],
+   rows:[['grübeln und schämen','bemerken'],['sich zurückziehen','neu ausrichten'],['um sich kreisen','auf Jesus schauen']],
+   after:'„Scham ist auch eine Form der Ich-Bezogenheit.“'},
+  {type:'levels', plain:true, h:'Die Feinjustierung', task:'Geh alle vier Schritte durch.', btn:'Und dann …',
+   levels:[{n:'Bemerken.'},{n:'Ohne Drama annehmen.'},{n:'Um Verzeihung bitten – bei schwerer Schuld in der Beichte.'},{n:'Zurück zur Liebe: „Jesus, ich liebe dich.“'}],
+   after:'Wer mit sich barmherzig ist, wird es auch mit anderen.'},
+  {type:'reveal', h:'Nie gut genug – das befreit', task:TAP,
+   text:P('„Genüge ich?“ – Nein, aus mir heraus nie.'),
+   cards:[{t:'Der Druck fällt weg', b:'Ich muss nichts mehr beweisen.'},{t:'Kein Fall ins Leere', b:'Das Genügen wird geschenkt: Gnade.'},{t:'Demut', b:'ist klares Sehen, nicht Kleinmachen.'}]},
+  {type:'reveal', h:'Die Beichte', task:TAP, cols:2,
+   text:P('Für schwere Schuld schenkt Christus seiner Kirche die Vergebung (Joh 20,23).'),
+   cards:[{t:'Wirklich vergeben', b:'Der Priester spricht im Namen Christi los.'},{t:'Neu beginnen', b:'ohne Grübeln, ohne Scham.'}]},
+  {type:'reflect', h:'Stolpern erlaubt', task:NOTE,
+   text:P('„Wer in Richtung des Schatzes fällt, ist dem Frieden näher als wer perfekt stillsteht.“'),
+   prompt:'Welcher Fehler war eigentlich eine Rückmeldung?'}
+]},
+{part:2, t:'Empathie – das tiefer werdende Sehen', src:F + ' · Kapitel 11', slides:[
+  T('Die eigene Brille absetzen.'),
+  {type:'rucksack', h:'Der unsichtbare Rucksack', task:'Sieh genauer hin.',
+   text:P('Es kommt keine Antwort. Was trägt der andere gerade?'),
+   items:['Überforderung','eine Sorge','Müdigkeit','ein stiller Kampf'],
+   after:'Wer schwer trägt, kann nicht plaudern.'},
+  {type:'bricks', h:'Hinter der Mauer', task:'Trag die Mauer ab.', hidden:'Unsicherheit · Angst · Schutz',
+   text:P('Manche wirken schroff. Was steckt dahinter?'),
+   after:'Jesus sah in Zachäus den Suchenden (Lk 19).'},
+  {type:'reveal', h:'Was Empathie ist', task:TAP,
+   cards:[{t:'Kein weiches Gefühl', b:'sondern ein Entschluss.'},{t:'Eine Disziplin', b:'Lücken nicht mit Ängsten füllen.'},{t:'Ein Weg', b:'vom Urteil zur Verbundenheit.'}]}
+]},
+{part:2, t:'Worte als Brücken', src:F + ' · Kapitel 12', slides:[
+  T('Jedes Wort trägt einen Geist in sich.'),
+  {type:'reveal', h:'Haken oder Brücke', task:TAP, cols:2,
+   text:P('Worte sind nie neutral.'),
+   cards:[{t:'Der Haken', b:'will etwas fangen – der andere zieht sich zurück.'},{t:'Die Brücke', b:'ist ein Angebot, das niemanden zwingt.'}]},
+  {type:'sort', h:'Selbst ausprobieren', task:'Ordne alle Nachrichten ein.',
+   text:P('Haken oder Brücke?'),
+   bins:['Haken','Brücke'],
+   items:[['„Warum meldest du dich nie?“',0],['„Ich habe an dich gedacht.“',1],['„Du tust mir weh, weil du schweigst.“',0],['„Ich verstehe, dass du Zeit brauchst.“',1],['„Beweis mir, dass du mich magst!“',0],['„Einen guten Tag dir!“',1]],
+   after:'Ähnlicher Inhalt – völlig andere Richtung.'},
+  {type:'reflect', h:'Eine Brücke bauen', task:NOTE, ph:'Wenn du magst: Wie klingt der Satz als Brücke?',
+   text:P('Jesus sprach in Einladungen: „Komm.“'),
+   prompt:'Wie klingt „Warum meldest du dich nie?“ als Brücke?'}
+]},
+{part:2, t:'Begegnung mit dem Anderen', src:F + ' · Kapitel 13', gr:true, slides:[
+  T('Ein Schlüssel für jede Begegnung.'),
+  {type:'reveal', gr:true, h:'Die reife Goldene Regel', task:'Tippe auf die Karte.', cols:1,
+   cards:[{t:'Die Frage in jedem Moment', b:'„Was würde mir an seiner Stelle guttun?“'}]},
+  {type:'contrast', gr:true, h:'Vier Begegnungen', task:ROWS,
+   heads:['der …','braucht'],
+   rows:[['Verschlossene','Geduld und Raum'],['Fordernde','Klarheit und Grenze'],['Unsichere','Verlässlichkeit'],['Offene','Dankbarkeit ohne Besitz']],
+   after:'Wir lieben alle aus derselben Quelle.'},
+  {type:'reveal', h:'Zwei Fragen', task:TAP, cols:2,
+   cards:[{t:'Wer bedürftig ist, fragt:', b:'„Was brauche ich von dir?“'},{t:'Wer beschenkt ist, fragt:', b:'„Was brauchst du?“'}],
+   after:'„Hier werde ich nicht benutzt, hier werde ich erkannt.“'}
+]},
+{part:2, t:'Das klare Innere', src:F + ' · Kapitel 15', slides:[
+  T('Die Disziplin der Stille.'),
+  {type:'lake', h:'Der aufgewühlte See', task:'Werde still, bis der Grund sichtbar ist.',
+   text:P('Im aufgewühlten Wasser sieht man den Schatz nicht – obwohl er da ist.'),
+   after:'Hier sind wir einfach da, vor Jesus.'},
+  {type:'contrast', h:'Impuls oder Wahrheit', task:ROWS,
+   heads:['der Impuls','die Wahrheit'],
+   rows:[['laut und drängend','leise – sie hat Zeit'],['„Tu es sofort!“','„Dies ist der Weg.“'],['aus Angst','wie fester Boden']],
+   after:'„Das ist nur meine Angst“ – und ich lasse den Impuls ziehen.'},
+  {type:'reveal', h:'Geistige Hygiene', task:TAP,
+   cards:[{t:'Eine Pause', b:'vor dem Antworten.'},{t:'Den Raum verlassen', b:'wenn es giftig wird.'},{t:'Das Handy weglegen', b:'wenn die Flut zu groß wird.'}],
+   after:'„Wir sind Geliebte.“'},
+  {type:'reflect', h:'Dein Ort der Stille', task:NOTE,
+   prompt:'Wo findest du dein klares Inneres?'}
+]},
+{part:2, t:'Der Schatz, der alles neu ordnet', src:F + ' · Kapitel 16 und 17', slides:[
+  T('Vom Haben zum Sein.'),
+  {type:'reveal', h:'Lieben, ohne zu besitzen', task:TAP, cols:2,
+   text:P('Klammern ist Angst.'),
+   cards:[{t:'In Beziehungen', b:'„Ich bin auch ganz, wenn du gehst.“'},{t:'In Plänen', b:'„Ich weiß, wer mich hält.“'}],
+   after:'Man kehrt gern dorthin zurück, wo man sein darf.'},
+  {type:'scale', h:'Die Waage', task:'Tippe alle drei Fragen an.', left:'die Welt', right:'die Seele',
+   text:Q('Was nützt es, die ganze Welt zu gewinnen und an der Seele Schaden zu nehmen?', 'nach Mk 8,36'),
+   items:[['der Sieg im Streit','die Verbundenheit'],['erzwungene Nähe','meine Würde'],['äußerer Glanz','die Wärme in mir']],
+   after:'Den Frieden verkaufe ich nicht mehr für Applaus.'},
+  {type:'contrast', h:'Die Freiheit des Beschenkten', task:ROWS,
+   heads:['weil wir …','müssen wir nicht mehr …'],
+   rows:[['satt sind','andere leerfressen'],['geliebt sind','um Anerkennung betteln'],['gehalten werden','festhalten']],
+   after:'Wir können Brücken bauen – und abbrechen, wo sie zerstören.'}
+]},
+{part:2, t:'Die innere Mitte', src:DR + ' · Kapitel 10–12', slides:[
+  T('Hineingenommen in eine Liebe, die schon vor uns war.'),
+  {type:'scutum', h:'Der Schild des Glaubens', task:'Tippe alle drei Personen an.',
+   text:P('Das „Scutum Fidei“: drei Personen – in der Mitte der eine Gott.'),
+   after:'Verschieden als Personen, eins im Wesen.'},
+  {type:'reveal', h:'Auch der Mensch hat eine Mitte', task:TAP,
+   cards:[{t:'Viele Seiten', b:'Körper, Seele, Geist; Tun und Fühlen.'},{t:'Eine Mitte', b:'Glück ist das Ruhen in ihr.'},{t:'Innen', b:'„Das Reich Gottes ist in euch“ (Lk 17,21).'}],
+   after:'Wer zu sich kommt, kommt zu Gott.'},
+  {type:'reveal', gr:true, h:'In Gottes Fußstapfen', task:TAP, cols:2,
+   text:P('Die Goldene Regel ist Gottes eigene Bewegung: Er liebt – und wir lieben mit.'),
+   cards:[{t:'Zerteilt', b:'„Das Gute, das ich will, tue ich nicht“ (Röm 7,19).'},{t:'Eins', b:'Körper, Geist und Seele werden ganz.'}]},
+  {type:'reveal', h:'Der Samariter', task:TAP, cols:2,
+   text:P('Ein Fremder hält an und verbindet die Wunden (Lk 10).'),
+   cards:[{t:'Er handelte aus seiner Mitte', b:'ohne sie benennen zu können.'},{t:'„Tu desgleichen“', b:'Urteilen ist nicht unsere Aufgabe.'}]},
+  {type:'hold', h:'Das Einfachste', task:'Halte den Knopf gedrückt.', label:'Jesus, ich liebe dich',
+   text:Q('Unruhig ist unser Herz, bis es ruht in dir.', 'Augustinus'),
+   after:Q('Ich bin bei euch alle Tage bis zum Ende der Welt.', 'Mt 28,20')},
+  {type:'reflect', h:'Woran hängt dein Herz?', task:NOTE,
+   prompt:'Was nimmst du von diesem Weg mit?'}
+]}
+];
+})();
+
+</script>
+<script>
+(function(){
+"use strict";
+var FREE = window.KURS_FREI === true || /[?&]frei\b/.test(location.search);
+var KEY = 'lichtfrieden_v1' + (FREE ? '_frei' : '');
+var S = {done:{}, refl:{}, pos:null, mood:{}, moodl:{}};
+try { var raw = localStorage.getItem(KEY); if (raw) { var o = JSON.parse(raw); S.done = o.done||{}; S.refl = o.refl||{}; S.pos = o.pos||null; S.mood = o.mood||{}; S.moodl = o.moodl||{}; } } catch(e) {}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} }
+
+var ST = window.STATIONS;
+var $ = function(id){ return document.getElementById(id); };
+var stage = $('stage'), crumb = $('crumb'), dots = $('dots'), prevB = $('prev'), nextB = $('next'), hint = $('hint'), homeB = $('home');
+var cur = null, cleanups = [];
+function onCleanup(f){ cleanups.push(f); }
+function runCleanup(){ cleanups.forEach(function(f){ try{f();}catch(e){} }); cleanups = []; }
+
+function el(tag, cls, html){ var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+function shuffle(a){ a = a.slice(); for (var i = a.length-1; i > 0; i--) { var j = Math.floor(Math.random()*(i+1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function shake(e){ e.classList.remove('shake'); void e.offsetWidth; e.classList.add('shake'); }
+function key(s,i){ return s + '-' + i; }
+function slideDone(s,i){ return ST[s].slides[i].type === 'title' || !!S.done[key(s,i)]; }
+function isDone(s,i){ return FREE || slideDone(s,i); }
+function stationDone(s){ for (var i = 0; i < ST[s].slides.length; i++) if (!slideDone(s,i)) return false; return true; }
+function stationOpen(s){ return FREE || s === 0 || stationDone(s-1); }
+function firstOpen(s){ for (var i = 0; i < ST[s].slides.length; i++) if (!slideDone(s,i)) return (i > 0 && !S.done[key(s,i-1)]) ? 0 : i; return 0; }
+function setTheme(p){ document.body.className = 'licht'; }
+
+/* ---------- Hinweis „mehr“ ---------- */
+var more = document.createElement('button'); more.className = 'more'; more.textContent = 'mehr ↓'; more.style.display = 'none';
+document.getElementById('app').appendChild(more);
+function updMore(){ var o = stage.scrollHeight - stage.clientHeight - stage.scrollTop; more.style.display = o > 12 ? '' : 'none'; }
+more.onclick = function(){ stage.scrollBy({top: stage.clientHeight*.7, behavior: 'smooth'}); };
+stage.addEventListener('scroll', updMore);
+if (window.MutationObserver) new MutationObserver(function(){ setTimeout(updMore, 60); }).observe(stage, {childList: true, subtree: true, attributes: true});
+window.addEventListener('resize', updMore);
+
+/* ---------- Navigation ---------- */
+function showSlide(s, i){
+  runCleanup();
+  cur = {s:s, i:i}; S.pos = [s,i]; save();
+  var st = ST[s], sl = st.slides[i];
+  setTheme(st.part);
+  stage.innerHTML = '';
+  var box = el('div', 'slide' + (sl.type === 'title' ? ' title' : ''));
+  if (sl.type === 'title') {
+    box.appendChild(el('div','emblem', st.part === 2 ? ICON_ACKER : ICON_LICHT));
+    box.appendChild(el('div','num','Station ' + (s+1) + ' von ' + ST.length));
+    box.appendChild(el('h1','', st.t));
+    box.appendChild(el('div','src', st.src));
+    if (sl.intro) box.appendChild(el('div','intro serif', sl.intro));
+  } else {
+    if (sl.h) box.appendChild(el('h2','', '<small>' + st.t + (sl.gr ? ' <span class="grb">' + SCALE + ' Goldene Regel</span>' : '') + '</small>' + sl.h));
+    if (sl.text) box.appendChild(el('div','txt', sl.text));
+    var w = el('div','widget');
+    box.appendChild(w);
+    var shown = false;
+    var done = function(){
+      if (!shown && sl.after) { shown = true; w.appendChild(el('div','after', sl.after)); }
+      setTimeout(function(){ if (stage.scrollHeight > stage.clientHeight + 4) stage.scrollTo({top: stage.scrollHeight, behavior: 'smooth'}); }, 80);
+      if (!S.done[key(s,i)]) { S.done[key(s,i)] = true; save(); }
+      updateNav(true);
+    };
+    var fn = W[sl.type];
+    if (fn) fn(w, sl, done, key(s,i)); else w.appendChild(el('div','', '[' + sl.type + ']'));
+  }
+  stage.appendChild(box);
+  stage.scrollTop = 0;
+  updMore();
+  crumb.innerHTML = (FREE ? '<span class="free">Durchklick<span class="pp">-Version</span></span> ' : '') + '<span class="pp">' + (st.part === 2 ? 'Teil II · Der Weg' : 'Teil I · Das Fundament') + ' — </span><b>' + (s+1) + '. ' + st.t + '</b>';
+  renderDots();
+  updateNav(false);
+  document.querySelector('footer').style.display = '';
+}
+function renderDots(){
+  dots.innerHTML = '';
+  var st = ST[cur.s];
+  var reach = true;
+  st.slides.forEach(function(_, i){
+    var d = el('button','dot' + (i === cur.i ? ' c' : (isDone(cur.s,i) ? ' d' : '')));
+    d.title = 'Seite ' + (i+1);
+    d.disabled = !reach && !FREE;
+    if (!isDone(cur.s,i)) reach = false;
+    d.onclick = function(){ showSlide(cur.s, i); };
+    dots.appendChild(d);
+  });
+}
+function updateNav(justDone){
+  if (!cur) return;
+  var ok = isDone(cur.s, cur.i);
+  nextB.disabled = !ok;
+  hint.textContent = ok ? '' : (ST[cur.s].slides[cur.i].task || 'Bearbeite diese Seite – dann geht es weiter.');
+  if (justDone) { nextB.classList.remove('pulse'); void nextB.offsetWidth; nextB.classList.add('pulse'); renderDots(); }
+}
+prevB.onclick = function(){ if (!cur) return; if (cur.i > 0) showSlide(cur.s, cur.i-1); else if (cur.s > 0) showSlide(cur.s-1, ST[cur.s-1].slides.length-1); else showMap(); };
+nextB.onclick = function(){
+  if (!cur || nextB.disabled) return;
+  var st = ST[cur.s];
+  if (cur.i < st.slides.length-1) showSlide(cur.s, cur.i+1);
+  else if (cur.s === ST.length-1) showEnd();
+  else showSlide(cur.s+1, 0);
+};
+homeB.onclick = function(){ showMap(); };
+document.addEventListener('keydown', function(e){
+  if (e.target && /TEXTAREA|INPUT/.test(e.target.tagName)) return;
+  if (e.key === 'ArrowRight' && cur && !nextB.disabled) nextB.onclick();
+  if (e.key === 'ArrowLeft' && cur) prevB.onclick();
+});
+
+function showMap(highlight){
+  runCleanup(); cur = null; setTheme(1);
+  document.querySelector('footer').style.display = 'none';
+  dots.innerHTML = '';
+  crumb.innerHTML = (FREE ? '<span class="free">Durchklick<span class="pp">-Version</span></span> ' : '') + '<b>Übersicht</b>';
+  stage.innerHTML = '';
+  var m = el('div','map slide');
+  m.appendChild(el('h1','', 'Das verborgene Licht · Friede des Herzens'));
+  m.appendChild(el('div','lead', 'Ein Weg in ' + ST.length + ' Stationen durch meine persönlichen Erkenntnisse aus den Büchern „Das verborgene Licht“, „Friede des Herzens“, „Die Dreifaltigkeit“ und „Künstliche Intelligenz und Menschheit“ von Norbert Prebeck. Der erste Teil legt das Fundament: Wer ist Jesus Christus, und warum glaube ich an ihn? Der zweite Teil zeigt den Weg in den Alltag: den Frieden des Herzens. Die Bücher musst du dafür nicht kennen – jede Station erklärt sich selbst. ' + (FREE ? 'In dieser Version sind alle Stationen frei zugänglich.' : 'Jede Station öffnet sich, sobald die vorige abgeschlossen ist. Deine Notizen bleiben auf diesem Gerät.')));
+  var nextS = -1;
+  for (var s = 0; s < ST.length; s++) if (!stationDone(s)) { nextS = s; break; }
+  if (highlight != null) nextS = highlight;
+  [1,2].forEach(function(p){
+    var part = el('div','part');
+    part.appendChild(el('h3','', p === 1 ? 'Teil I · Das Fundament' : 'Teil II · Der Weg'));
+    var tiles = el('div','tiles');
+    ST.forEach(function(st, s){
+      if (st.part !== p) return;
+      var open = stationOpen(s), dn = stationDone(s) && !FREE;
+      var t = el('button','tile p' + p + (s === nextS && !FREE ? ' next' : '') + (dn ? ' dn' : ''));
+      t.innerHTML = '<span class="tn">STATION ' + (s+1) + '</span><span class="tt">' + st.t + '</span><span class="st">' + (dn ? FLOWER : (open ? BUD_OPEN : BUD)) + '</span>' + (st.gr ? '<span class="tgr" title="Goldene Regel">' + SCALE + '</span>' : '');
+      t.disabled = !open;
+      t.onclick = function(){ showSlide(s, FREE ? 0 : (stationDone(s) ? 0 : firstOpen(s))); };
+      tiles.appendChild(t);
+    });
+    part.appendChild(tiles);
+    m.appendChild(part);
+  });
+  var row = el('div','maprow');
+  if (nextS >= 0) {
+    var go = el('button','btn', (Object.keys(S.done).length ? 'Weitergehen: Station ' : 'Beginnen: Station ') + (nextS+1));
+    go.onclick = function(){ showSlide(nextS, FREE ? 0 : firstOpen(nextS)); };
+    row.appendChild(go);
+  } else {
+    var en = el('button','btn','Abschluss ansehen'); en.onclick = showEnd; row.appendChild(en);
+  }
+  var rs = el('button','reset','Fortschritt auf diesem Gerät zurücksetzen');
+  rs.onclick = function(){ if (confirm('Wirklich allen Fortschritt und alle Notizen löschen?')) { S = {done:{},refl:{},pos:null,mood:{},moodl:{}}; save(); showMap(); } };
+  row.appendChild(rs);
+  m.appendChild(row);
+  stage.appendChild(m);
+}
+
+function showEnd(){
+  runCleanup(); cur = null; setTheme(2);
+  document.querySelector('footer').style.display = 'none';
+  dots.innerHTML = ''; crumb.innerHTML = '<b>Abschluss</b>';
+  stage.innerHTML = '';
+  var m = el('div','slide end');
+  m.appendChild(el('h2','', '<small>Am Ende des Weges</small>Die Freude des Ackerbesitzers'));
+  m.appendChild(el('div','txt', '<blockquote>„Du bist nicht allein auf deinem Acker. In der Stille, im Lärm, in der Arbeit und in der Ruhe ist jemand bei dir, der dich kennt und der dich liebt.“<cite>Friede des Herzens, Schluss</cite></blockquote><p>Hier sind deine Gedanken auf dem Weg:</p>'));
+  var r = el('div','refl');
+  var any = false;
+  ST.forEach(function(st, s){ st.slides.forEach(function(sl, i){
+    var v = (S.refl[key(s,i)] || '').trim(), m = S.mood[key(s,i)];
+    if (sl.type === 'reflect' && (v || m)) { any = true; var d = el('div'); d.appendChild(el('b','', 'Station ' + (s+1) + ' · ' + st.t)); d.appendChild(el('div','small', sl.prompt)); var p = el('div'); p.textContent = (m ? m + ' ' + (S.moodl[key(s,i)] || '') + (v ? ' – ' : '') : '') + v; d.appendChild(p); r.appendChild(d); }
+  }); });
+  if (!any) r.appendChild(el('div','muted','Noch keine Notizen gespeichert.'));
+  m.appendChild(r);
+  var row = el('div','row');
+  var pr = el('button','btn','Drucken'); pr.onclick = function(){ window.print(); };
+  var mp = el('button','btn ghost','Zur Übersicht'); mp.onclick = function(){ showMap(); };
+  row.appendChild(pr); row.appendChild(mp); m.appendChild(row);
+  stage.appendChild(m);
+}
+
+/* ---------- Bausteine ---------- */
+var W = {};
+W.reveal = function(w, sl, done){
+  var g = el('div','cards' + (sl.glow ? ' glowbox' : ''));
+  g.style.setProperty('--cols', sl.cols || Math.min(sl.cards.length, 3));
+  var n = 0;
+  sl.cards.forEach(function(c){
+    var b = el('button','card', (c.icon ? '<span class="ic">' + c.icon + '</span>' : '') + '<b>' + c.t + '</b><p>' + c.b + '</p><span class="tap">antippen</span>');
+    b.onclick = function(){
+      if (b.classList.contains('open')) return;
+      b.classList.add('open'); n++;
+      if (sl.glow) g.style.setProperty('--glow', n / sl.cards.length);
+      if (n === sl.cards.length) done();
+    };
+    g.appendChild(b);
+  });
+  w.appendChild(g);
+};
+W.choice = function(w, sl, done){
+  w.appendChild(el('div','q', sl.q));
+  var box = el('div','opts'), btns = [];
+  sl.opts.forEach(function(t, idx){
+    var b = el('button','opt', t);
+    b.onclick = function(){
+      btns.forEach(function(x){ x.disabled = true; });
+      b.classList.add('sel');
+      if (sl.ok != null) btns[sl.ok].insertAdjacentHTML('beforeend', ' <span class="badge">So sehe ich es</span>');
+      if (sl.fb) w.appendChild(el('div','after', sl.fb));
+      done();
+    };
+    btns.push(b); box.appendChild(b);
+  });
+  w.appendChild(box);
+};
+W.sort = function(w, sl, done){
+  var items = shuffle(sl.items), k = 0;
+  var chip = el('div','sortchip');
+  var bins = el('div','bins'), lists = [], bb = [];
+  sl.bins.forEach(function(name, bi){
+    var b = el('div','bin');
+    var btn = el('button','binbtn', name);
+    btn.onclick = function(){
+      if (k >= items.length) return;
+      var it = items[k];
+      lists[it[1]].appendChild(el('div','placed', it[0] + ''));
+      k++; next();
+    };
+    bb.push(btn); b.appendChild(btn);
+    var l = el('div'); l.style.display = 'flex'; l.style.flexDirection = 'column'; l.style.gap = '.35rem';
+    lists.push(l); b.appendChild(l); bins.appendChild(b);
+  });
+  function next(){
+    if (k < items.length) chip.innerHTML = items[k][0] + '';
+    else { chip.innerHTML = 'Alles eingeordnet ✓'; bb.forEach(function(x){ x.disabled = true; }); done(); }
+  }
+  w.appendChild(chip); w.appendChild(bins); next();
+};
+W.contrast = function(w, sl, done){
+  var g = el('div','ctr');
+  var hd = el('div','crow head'); hd.innerHTML = '<span>' + sl.heads[0] + '</span><span>' + sl.heads[1] + '</span>'; g.appendChild(hd);
+  var n = 0;
+  sl.rows.forEach(function(r){
+    var b = el('button','crow', '<span class="l">' + r[0] + '</span><span class="r"><i>antippen</i></span>');
+    b.onclick = function(){ if (b.classList.contains('open')) return; b.classList.add('open'); b.querySelector('.r').innerHTML = r[1]; n++; if (n === sl.rows.length) done(); };
+    g.appendChild(b);
+  });
+  w.appendChild(g);
+};
+W.match = function(w, sl, done){
+  var g = el('div','match'), L = el('div','mcol'), R = el('div','mcol');
+  var sel = null, n = 0;
+  var lb = sl.pairs.map(function(p, i){
+    var b = el('button','mitem', p[0]); b.dataset.i = i;
+    b.onclick = function(){ if (b.classList.contains('lock')) return; lb.forEach(function(x){ x.classList.remove('sel'); }); sel = i; b.classList.add('sel'); };
+    L.appendChild(b); return b;
+  });
+  shuffle(sl.pairs.map(function(_, i){ return i; })).forEach(function(i){
+    var b = el('button','mitem', sl.pairs[i][1]);
+    b.onclick = function(){
+      if (b.classList.contains('lock')) return;
+      if (sel === null) { shake(L); return; }
+      if (sel === i) {
+        var c = 'c' + (n % 5);
+        b.classList.add('lock', c); lb[i].classList.remove('sel'); lb[i].classList.add('lock', c);
+        sel = null; n++;
+        if (n === sl.pairs.length) done();
+      } else shake(b);
+    };
+    R.appendChild(b);
+  });
+  g.appendChild(L); g.appendChild(R); w.appendChild(g);
+};
+W.order = function(w, sl, done){
+  var box = el('div','opts'), k = 0;
+  shuffle(sl.items.map(function(_, i){ return i; })).forEach(function(i){
+    var b = el('button','opt', sl.items[i]);
+    b.onclick = function(){
+      if (b.disabled) return;
+      if (i === k) { k++; b.disabled = true; b.classList.add('ok'); b.innerHTML = '<b>' + k + '.</b> ' + sl.items[i]; b.style.order = k; if (k === sl.items.length) done(); }
+      else shake(b);
+    };
+    b.style.order = 100;
+    box.appendChild(b);
+  });
+  w.appendChild(box);
+};
+var MOODS = [['🙏','dankbar'],['😌','ruhig'],['✨','hoffnungsvoll'],['❤️','berührt'],['🌱','im Wachsen'],['🤔','nachdenklich'],['😕','unsicher'],['😔','schwer']];
+W.reflect = function(w, sl, done, k){
+  w.appendChild(el('div','q', sl.prompt));
+  var row = el('div','moods'), fired = false;
+  function fire(){ if (!fired) { fired = true; done(); } }
+  var mb = (sl.moods || MOODS).map(function(m){
+    var b = el('button','mood' + (S.mood && S.mood[k] === m[0] ? ' sel' : ''), '<span>' + m[0] + '</span><small>' + m[1] + '</small>');
+    b.onclick = function(){ mb.forEach(function(x){ x.classList.remove('sel'); }); b.classList.add('sel'); S.mood = S.mood || {}; S.mood[k] = m[0]; S.moodl = S.moodl || {}; S.moodl[k] = m[1]; save(); fire(); };
+    row.appendChild(b); return b;
+  });
+  w.appendChild(row);
+  var ta = el('textarea'); ta.placeholder = sl.ph || 'Wenn du magst, halte deinen Gedanken auch in Worten fest …'; ta.value = S.refl[k] || '';
+  ta.oninput = function(){ S.refl[k] = ta.value; save(); if (ta.value.trim().length >= 10) fire(); };
+  w.appendChild(ta);
+  if ((S.mood && S.mood[k]) || (S.refl[k] || '').trim().length >= 10) fire();
+};
+W.multi = function(w, sl, done){
+  var box = el('div','chips'), st = sl.items.map(function(){ return false; });
+  var bs = sl.items.map(function(it, i){
+    var b = el('button','chip', it[0]);
+    b.onclick = function(){ st[i] = !st[i]; b.classList.toggle('sel', st[i]); };
+    box.appendChild(b); return b;
+  });
+  var fb = el('div','fbk');
+  var chk = el('button','btn','Prüfen');
+  chk.onclick = function(){
+    var wrong = 0, miss = 0;
+    sl.items.forEach(function(it, i){ if (st[i] && !it[1]) { wrong++; shake(bs[i]); } if (!st[i] && it[1]) miss++; });
+    if (!wrong && !miss) { fb.className = 'fbk'; fb.textContent = ''; chk.disabled = true; bs.forEach(function(b){ b.disabled = true; }); done(); }
+    else { fb.className = 'fbk bad'; fb.textContent = wrong ? 'Mindestens eine Auswahl passt nicht.' : 'Es fehlt noch etwas.'; }
+  };
+  w.appendChild(box); w.appendChild(chk); w.appendChild(fb);
+};
+W.scen = function(w, sl, done){
+  var k = 0, box = el('div');
+  w.appendChild(box);
+  function show(){
+    box.innerHTML = '';
+    var sc = sl.scen[k];
+    
+    box.appendChild(el('div','panel serif', sc.s));
+    var row = el('div','row'); row.style.marginTop = '.7rem';
+    var bs = sl.labels.map(function(lab, i){
+      var b = el('button','opt', lab);
+      b.onclick = function(){
+        bs.forEach(function(x){ x.disabled = true; });
+        b.classList.add('sel');
+        bs[sc.ok].insertAdjacentHTML('beforeend', ' <span class="badge">So sehe ich es</span>');
+        box.appendChild(el('div','after', sc.fb));
+        if (k < sl.scen.length-1) { var n = el('button','btn','Nächste Situation'); n.style.marginTop = '.6rem'; n.onclick = function(){ k++; show(); }; box.appendChild(n); }
+        else done();
+      };
+      row.appendChild(b); return b;
+    });
+    box.appendChild(row);
+  }
+  show();
+};
+W.feelings = function(w, sl, done){
+  var box = el('div','chips'), n = 0;
+  sl.items.forEach(function(t){
+    var b = el('button','chip', t);
+    b.onclick = function(){ if (b.classList.contains('gone')) return; b.classList.add('gone'); n++; if (n === sl.items.length) done(); };
+    box.appendChild(b);
+  });
+  w.appendChild(box);
+};
+W.slider = function(w, sl, done){
+  var app = document.getElementById('app');
+  var lab = el('div','formula sliderlab', 'erfülltes Leben'); lab.style.opacity = '.25';
+  var r = el('input'); r.type = 'range'; r.min = 0; r.max = 100; r.value = 0; r.style.width = '100%'; r.style.accentColor = 'var(--acc)';
+  var row = el('div','meters'); row.innerHTML = '<span>' + sl.left + '</span>'; row.appendChild(r);
+  var fired = false;
+  r.oninput = function(){
+    var p = r.value/100;
+    app.style.setProperty('--lift', p); app.classList.toggle('lit1', p > .3); app.classList.toggle('lit', p > .62);
+    lab.style.opacity = .25 + .75*p; lab.style.transform = 'scale(' + (1 + .25*p) + ')';
+    if (!fired && r.value >= 97) { fired = true; done(); }
+  };
+  onCleanup(function(){ app.style.setProperty('--lift', 0); app.classList.remove('lit','lit1'); });
+  w.appendChild(lab); w.appendChild(row);
+};
+W.father = function(w, sl, done){
+  var m = el('div','meters');
+  m.innerHTML = '<span>Gerechtigkeit</span><div class="meter"><i></i></div><span>Liebe</span><div class="meter"><i></i></div>';
+  var bars = m.querySelectorAll('i');
+  var box = el('div','opts'), fb = el('div','panel'); fb.innerHTML = '<span class="muted">Wähle eine Möglichkeit – und beobachte die beiden Anzeigen.</span>';
+  sl.opts.forEach(function(o){
+    var b = el('button','opt', o.t);
+    b.onclick = function(){
+      bars[0].style.width = o.g + '%'; bars[1].style.width = o.l + '%';
+      box.querySelectorAll('.opt').forEach(function(x){ x.classList.remove('ok','bad'); });
+      b.classList.add(o.ok ? 'ok' : 'bad'); fb.innerHTML = o.fb;
+      if (o.ok) done();
+    };
+    box.appendChild(b);
+  });
+  w.appendChild(box); w.appendChild(m); w.appendChild(fb);
+};
+W.cross = function(w, sl, done){
+  var c = el('div','crossbox');
+  c.innerHTML = '<div class="beam v"><span>' + sl.v + '</span></div><div class="beam h"><span>' + sl.hz + '</span></div>';
+  var b = el('button','btn', sl.btn || 'Zusammenführen');
+  b.onclick = function(){ c.classList.add('j'); b.disabled = true; setTimeout(done, 1300); };
+  w.appendChild(c); w.appendChild(b);
+};
+W.trinity = function(w, sl, done){
+  var t = el('div','trin');
+  var P = [[150,40],[42,222],[258,222]];
+  var svg = '<svg viewBox="0 0 300 265"><line x1="150" y1="40" x2="42" y2="222"/><line x1="150" y1="40" x2="258" y2="222"/><line x1="42" y1="222" x2="258" y2="222"/><text x="150" y="160" text-anchor="middle" style="fill:var(--acc);font-size:16px;font-weight:700;font-family:Georgia,serif">ein Gott</text>';
+  sl.nodes.forEach(function(n, i){ svg += '<g class="node" data-i="' + i + '"><circle cx="' + P[i][0] + '" cy="' + P[i][1] + '" r="36"/><text x="' + P[i][0] + '" y="' + (P[i][1]+5) + '">' + n.n + '</text></g>'; });
+  svg += '</svg>';
+  t.innerHTML = svg;
+  var panel = el('div','panel', '<span class="muted">Tippe auf Vater, Sohn und Heiligen Geist.</span>');
+  t.appendChild(panel);
+  var seen = {};
+  t.querySelectorAll('.node').forEach(function(g){
+    g.addEventListener('click', function(){
+      var i = +g.getAttribute('data-i'); g.classList.add('v');
+      panel.innerHTML = '<b>' + sl.nodes[i].full + '</b><br>' + sl.nodes[i].b;
+      seen[i] = 1;
+      if (Object.keys(seen).length === 3) { t.classList.add('all'); done(); }
+    });
+  });
+  w.appendChild(t);
+};
+W.hold = function(w, sl, done){
+  var d = el('div','dark'), l = el('div','light'), b = el('button','btn', sl.label);
+  d.appendChild(l); d.appendChild(b);
+  var p = 0, holding = false, fin = false, raf = null, last = 0;
+  function tick(ts){
+    var dt = last ? (ts - last)/1000 : 0; last = ts;
+    if (!fin) { p += holding ? dt/2.6 : -dt/1.5; p = Math.max(0, Math.min(1, p)); }
+    d.style.setProperty('--p', fin ? 1 : p);
+    var q = fin ? 1 : p; app.style.setProperty('--lift', q); app.classList.toggle('lit1', q > .3); app.classList.toggle('lit', q > .62);
+    if (p >= 1 && !fin) { fin = true; b.textContent = 'Licht kehrt zurück'; done(); }
+    raf = requestAnimationFrame(tick);
+  }
+  raf = requestAnimationFrame(tick);
+  var app = document.getElementById('app');
+  onCleanup(function(){ cancelAnimationFrame(raf); app.style.setProperty('--lift', 0); app.classList.remove('lit','lit1'); });
+  function on(e){ e.preventDefault(); holding = true; }
+  function off(){ holding = false; }
+  b.addEventListener('pointerdown', on); b.addEventListener('pointerup', off); b.addEventListener('pointerleave', off); b.addEventListener('pointercancel', off);
+  b.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+  w.appendChild(d);
+};
+W.timeline = function(w, sl, done){
+  var tl = el('div','tl'); tl.appendChild(el('div','axis'));
+  var panel = el('div','panel', '<span class="muted">Tippe auf die Punkte des Zeitstrahls.</span>');
+  var seen = {}, evs = [];
+  sl.ev.forEach(function(e, i){
+    var d = el('button','ev ' + (i % 2 ? 'dn' : 'up') + (i === 0 ? ' first' : '') + (i === sl.ev.length-1 ? ' last' : ''));
+    d.style.left = e.x + '%';
+    d.innerHTML = '<span class="pt"></span><span class="lab"><b>' + e.n + '</b><span>' + e.d + '</span></span>';
+    d.onclick = function(){
+      evs.forEach(function(x){ x.classList.remove('s'); }); d.classList.add('s','v');
+      panel.innerHTML = '<b>' + e.n + '</b> · <span class="muted">' + e.d + '</span><br>' + e.t + (e.f ? '<br>→ ' + e.f : '');
+      seen[i] = 1; if (Object.keys(seen).length === sl.ev.length) done();
+    };
+    evs.push(d); tl.appendChild(d);
+  });
+  w.appendChild(tl); w.appendChild(panel);
+};
+W.compass = function(w, sl, done){
+  var c = el('div','compass');
+  c.innerHTML = '<span class="n">N</span><div class="needle"><svg viewBox="0 0 100 100"><polygon points="50,10 57,50 43,50" fill="var(--acc)"/><polygon points="50,90 57,50 43,50" fill="var(--muted)"/><circle cx="50" cy="50" r="5" fill="var(--ink)"/></svg></div>';
+  var nd = c.querySelector('.needle'), a = 0, v = 0, set = false;
+  var iv = setInterval(function(){ if (set) return; v += (Math.random()-.5)*28 - a*.05; v *= .82; a += v; a = Math.max(-160, Math.min(160, a)); nd.style.transform = 'rotate(' + a + 'deg)'; }, 50);
+  onCleanup(function(){ clearInterval(iv); });
+  var b = el('button','btn', sl.btn);
+  b.onclick = function(){ set = true; nd.classList.add('set'); nd.style.transform = 'rotate(0deg)'; c.classList.add('ok'); b.disabled = true; setTimeout(done, 1200); };
+  w.appendChild(c); w.appendChild(b);
+};
+W.dough = function(w, sl, done){
+  var wrap = el('div','bowlwrap'), bowl = el('div','bowl'), dg = el('div','dough');
+  for (var i = 0; i < 9; i++) { var bub = el('i'); bub.style.left = (10 + Math.random()*80) + '%'; bub.style.top = (15 + Math.random()*70) + '%'; dg.appendChild(bub); }
+  bowl.appendChild(dg);
+  var msg = el('div','panel', '<span class="muted">Noch ist nur Mehl in der Schüssel.</span>');
+  var row = el('div','row'), put = el('button','btn','Sauerteig einbringen'), look = el('button','btn ghost','Nachsehen, ob schon etwas passiert');
+  look.style.display = 'none';
+  var p = 0, iv = null, fin = false;
+  function start(){
+    iv = setInterval(function(){
+      p += 0.8; dg.style.height = (12 + p*0.88) + '%';
+      if (p >= 100) { clearInterval(iv); fin = true; look.style.display = 'none'; msg.innerHTML = '<b>Durchsäuert.</b> Die Verwandlung geschah im Verborgenen – von innen, nicht durch Druck von außen.'; done(); }
+    }, 100);
+  }
+  put.onclick = function(){ put.style.display = 'none'; look.style.display = ''; msg.innerHTML = 'Der Sauerteig ist im Mehl – und für das Auge verschwunden. Jetzt beginnt das Vertrauen.'; start(); };
+  look.onclick = function(){
+    if (fin) return;
+    clearInterval(iv); p = 0; dg.classList.add('fall'); dg.style.height = '12%';
+    msg.innerHTML = 'Du hast den Teig aufgerissen, um nachzusehen – und ihn damit am Aufgehen gehindert. <b>Er beginnt von vorn.</b> Lass ihn einfach wirken.';
+    setTimeout(function(){ dg.classList.remove('fall'); start(); }, 700);
+  };
+  onCleanup(function(){ clearInterval(iv); });
+  row.appendChild(put); row.appendChild(look);
+  wrap.appendChild(bowl); w.appendChild(wrap); w.appendChild(row); w.appendChild(msg);
+};
+W.levels = function(w, sl, done){
+  var box = el('div','levels'), k = 0;
+  var ls = sl.levels.map(function(l, i){ var d = el('div','lvl ' + (sl.plain ? 'ln' : 'l' + i), '<b>' + (i+1) + '. ' + l.n + '</b>' + (l.b || '')); box.appendChild(d); return d; });
+  var b = el('button','btn', sl.btn);
+  ls[0].classList.add('on');
+  b.onclick = function(){ if (k >= ls.length-1) return; k++; ls[k].classList.add('on'); if (k === ls.length-1) { b.style.display = 'none'; done(); } };
+  w.appendChild(box); w.appendChild(b);
+};
+W.radio = function(w, sl, done){
+  var r = el('div','radio');
+  var fq = el('div','freq'), msg = el('div','msg'), bars = el('div','bars');
+  for (var i = 0; i < 24; i++) bars.appendChild(el('i'));
+  var inp = el('input'); inp.type = 'range'; inp.min = 88; inp.max = 108; inp.step = 0.1; inp.value = 91.3;
+  var NOISE = '░▒▓#%&*~^·:;¦';
+  var fin = false;
+  function render(){
+    var f = +inp.value, d = Math.abs(f - sl.target);
+    fq.textContent = f.toFixed(1) + ' MHz';
+    var pn = fin ? 0 : Math.min(1, d/2.2);
+    var s = '';
+    for (var j = 0; j < sl.msg.length; j++) { var ch = sl.msg[j]; s += (ch !== ' ' && Math.random() < pn) ? NOISE[Math.floor(Math.random()*NOISE.length)] : ch; }
+    msg.textContent = s; msg.classList.toggle('clear', pn < .02);
+    bars.querySelectorAll('i').forEach(function(b){ b.style.height = (fin ? 15 + Math.random()*20 : 10 + Math.random()*90*pn) + '%'; });
+    if (!fin && d <= 0.15) { fin = true; inp.value = sl.target; fq.textContent = sl.target.toFixed(1) + ' MHz · klar'; done(); }
+  }
+  var iv = setInterval(render, 120);
+  onCleanup(function(){ clearInterval(iv); });
+  inp.oninput = render;
+  r.appendChild(fq); r.appendChild(bars); r.appendChild(msg); r.appendChild(inp);
+  w.appendChild(r); render();
+};
+W.rucksack = function(w, sl, done){
+  var sc = el('div','scene');
+  sc.innerHTML = '<svg viewBox="0 0 120 170"><circle cx="60" cy="30" r="18" fill="var(--muted)"/><path d="M32 165 L36 80 Q60 60 84 80 L88 165 Z" fill="var(--muted)"/><rect class="pack" x="78" y="72" width="34" height="52" rx="10" fill="var(--acc)" opacity="0" style="transition:opacity 1s"/><text x="60" y="8" text-anchor="middle" style="fill:var(--muted);font-size:14px">…</text></svg>';
+  var right = el('div'); right.style.display = 'flex'; right.style.flexDirection = 'column'; right.style.gap = '.5rem';
+  var list = el('div','cards'); list.style.setProperty('--cols', 2);
+  var b = el('button','btn', 'Genauer hinsehen'); b.style.alignSelf = 'flex-start';
+  var k = 0;
+  b.onclick = function(){
+    sc.querySelector('.pack').setAttribute('opacity', 1);
+    if (k < sl.items.length) { var c = el('div','card open', '<b>' + sl.items[k] + '</b>'); c.style.minHeight = '0'; list.appendChild(c); k++; }
+    if (k === sl.items.length) { b.style.display = 'none'; done(); } else b.textContent = 'Noch genauer hinsehen';
+  };
+  right.appendChild(b); right.appendChild(list);
+  sc.appendChild(right); w.appendChild(sc);
+};
+W.bricks = function(w, sl, done){
+  var wall = el('div','wall'); wall.appendChild(el('div','hid', sl.hidden));
+  var br = el('div','bricks'), n = 0, N = 15;
+  for (var i = 0; i < N; i++) { (function(){ var b = el('button','brick'); b.onclick = function(){ b.classList.add('off'); n++; if (n === N) done(); }; br.appendChild(b); })(); }
+  wall.appendChild(br);
+  w.appendChild(wall);
+};
+W.pebbles = function(w, sl, done){
+  var box = el('div','pebbles');
+  box.innerHTML = '<svg class="diamond" viewBox="0 0 100 100"><polygon points="20,38 35,18 65,18 80,38 50,88" fill="#cfeaff" stroke="#7fb4dd" stroke-width="2"/><polygon points="20,38 80,38 50,88" fill="#a9d6f7"/><polygon points="35,18 50,38 65,18" fill="#eaf6ff"/><line x1="20" y1="38" x2="80" y2="38" stroke="#7fb4dd" stroke-width="2"/></svg>';
+  var pos = [[2,8],[66,4],[0,64],[64,68],[34,82]];
+  var n = 0;
+  sl.items.forEach(function(t, i){
+    var p = el('button','peb', t); p.style.left = pos[i][0] + '%'; p.style.top = pos[i][1] + '%';
+    p.onclick = function(){ p.classList.add('off'); n++; box.style.setProperty('--g', n/sl.items.length); if (n === sl.items.length) done(); };
+    box.appendChild(p);
+  });
+  w.appendChild(box);
+};
+W.field = function(w, sl, done){
+  var f = el('div','field');
+  f.innerHTML = '<div class="treasure"><svg width="70" height="52" viewBox="0 0 70 52"><rect x="4" y="18" width="62" height="32" rx="4" fill="#8a5a22" stroke="#e2a640" stroke-width="3"/><path d="M4 22 Q35 -6 66 22" fill="#a06a2a" stroke="#e2a640" stroke-width="3"/><rect x="30" y="24" width="10" height="12" rx="2" fill="#ffd877"/></svg><span>' + sl.treasure + '</span></div>';
+  var soil = el('div','soil');
+  sl.layers.forEach(function(t){ soil.appendChild(el('div','', t)); });
+  f.appendChild(soil);
+  var b = el('button','btn', 'Unter die Oberfläche schauen');
+  b.onclick = function(){ f.classList.add('open'); b.disabled = true; setTimeout(done, 1500); };
+  w.appendChild(f); w.appendChild(b);
+};
+W.idu = function(w, sl, done){
+  var box = el('div','idu'), c = el('div','core ich', 'Ich');
+  box.appendChild(c);
+  var b = el('button','btn', sl.btn);
+  b.onclick = function(){ c.className = 'core du'; c.textContent = 'Du'; b.disabled = true; setTimeout(done, 1200); };
+  w.appendChild(box); w.appendChild(b);
+};
+W.lake = function(w, sl, done){
+  var cv = el('canvas','lake'); w.appendChild(cv);
+  var row = el('div','row'), still = el('button','btn','Still werden'), noise = el('button','btn ghost','Lärm der Welt');
+  row.appendChild(still); row.appendChild(noise); w.appendChild(row);
+  var ctx = cv.getContext('2d'), Wd = 0, H = 0, dpr = window.devicePixelRatio || 1;
+  function size(){ var r = cv.getBoundingClientRect(); Wd = r.width; H = r.height; cv.width = Wd*dpr; cv.height = H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); }
+  function bed(x){ return .84 - .05*Math.cos((x - .5)*Math.PI*1.6); }   // Sandgrund (relativ)
+  var P = [], mode = 'stir', fin = false;
+  for (var i = 0; i < 260; i++) P.push({x: Math.random(), y: .15 + Math.random()*.7, vx: 0, vy: 0, r: .8 + Math.random()*2.2, a: 1});
+  still.onclick = function(){ mode = 'still'; still.classList.add('ghost'); };
+  noise.onclick = function(){ if (fin) return; mode = 'stir'; still.classList.remove('ghost'); P.forEach(function(p){ p.vy = -.006 - Math.random()*.012; p.vx = (Math.random()-.5)*.01; p.a = 1; }); };
+  function mix(c1, c2, t){ return 'rgb(' + c1.map(function(v, i){ return Math.round(v + (c2[i]-v)*t); }).join(',') + ')'; }
+  var raf, t0 = performance.now();
+  function frame(now){
+    if (!Wd) size();
+    var t = (now - t0)/1000, settled = 0;
+    P.forEach(function(p){
+      if (mode === 'stir') { p.vx += (Math.random()-.5)*.0016; p.vy += (Math.random()-.5)*.0016; p.vx *= .97; p.vy *= .97; }
+      else { p.vx *= .92; p.vy += .00016; p.vy *= .985; }
+      p.x += p.vx; p.y += p.vy;
+      if (p.x < 0) { p.x = 0; p.vx *= -1; } if (p.x > 1) { p.x = 1; p.vx *= -1; }
+      if (p.y < .12) { p.y = .12; p.vy = Math.abs(p.vy); }
+      var f = bed(p.x) - .005;
+      if (p.y > f) { p.y = f; p.vy = 0; }
+      if (p.y >= f - .004) { settled++; if (mode === 'still') p.a = Math.max(0, p.a - .02); }
+    });
+    var clar = settled / P.length, mud = 1 - clar;
+    // Wasser
+    var g = ctx.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, mix([46,104,150],[104,104,78], mud*.85));
+    g.addColorStop(1, mix([10,28,54],[62,54,34], mud*.85));
+    ctx.fillStyle = g; ctx.fillRect(0, 0, Wd, H);
+    // Lichtstrahlen
+    if (clar > .2) {
+      ctx.save(); ctx.globalAlpha = (clar - .2)*.22;
+      for (var k = 0; k < 4; k++) {
+        var x0 = Wd*(.18 + k*.22) + Math.sin(t*.4 + k)*12;
+        var gr = ctx.createLinearGradient(0, 0, 0, H*.85); gr.addColorStop(0, 'rgba(255,240,200,.9)'); gr.addColorStop(1, 'rgba(255,240,200,0)');
+        ctx.fillStyle = gr; ctx.beginPath(); ctx.moveTo(x0, 0); ctx.lineTo(x0 + 26, 0); ctx.lineTo(x0 + 70, H*.85); ctx.lineTo(x0 + 18, H*.85); ctx.closePath(); ctx.fill();
+      }
+      ctx.restore();
+    }
+    // Schein hinter der Truhe
+    var cx = Wd/2, by = bed(.5)*H;
+    if (clar > .3) { var rg = ctx.createRadialGradient(cx, by - 22, 4, cx, by - 22, 110); rg.addColorStop(0, 'rgba(255,214,120,' + (.55*clar*clar) + ')'); rg.addColorStop(1, 'rgba(255,214,120,0)'); ctx.fillStyle = rg; ctx.fillRect(cx - 120, by - 140, 240, 200); }
+    // Sandgrund
+    var sg = ctx.createLinearGradient(0, H*.75, 0, H);
+    sg.addColorStop(0, mix([214,184,128],[120,100,64], mud*.7)); sg.addColorStop(1, mix([140,110,66],[70,58,36], mud*.7));
+    ctx.fillStyle = sg; ctx.beginPath(); ctx.moveTo(0, H);
+    for (var xx = 0; xx <= 40; xx++) ctx.lineTo(Wd*xx/40, bed(xx/40)*H);
+    ctx.lineTo(Wd, H); ctx.closePath(); ctx.fill();
+    // Truhe
+    ctx.save(); ctx.globalAlpha = Math.min(1, .15 + clar*1.1);
+    var bw = 78, bh = 40, lx = cx - bw/2, ly = by - bh + 6;
+    var wood = ctx.createLinearGradient(0, ly, 0, ly + bh); wood.addColorStop(0, '#8a5524'); wood.addColorStop(1, '#5a3412');
+    ctx.fillStyle = wood; ctx.beginPath(); ctx.moveTo(lx, ly); ctx.lineTo(lx + bw, ly); ctx.lineTo(lx + bw, ly + bh); ctx.lineTo(lx, ly + bh); ctx.closePath(); ctx.fill();
+    var lid = ctx.createLinearGradient(0, ly - 22, 0, ly); lid.addColorStop(0, '#a56a30'); lid.addColorStop(1, '#7a4a1c');
+    ctx.fillStyle = lid; ctx.beginPath(); ctx.moveTo(lx - 3, ly); ctx.lineTo(lx - 3, ly - 12); ctx.quadraticCurveTo(lx - 3, ly - 24, lx + 14, ly - 24); ctx.lineTo(lx + bw - 14, ly - 24); ctx.quadraticCurveTo(lx + bw + 3, ly - 24, lx + bw + 3, ly - 12); ctx.lineTo(lx + bw + 3, ly); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#e8b84a';
+    [lx + 12, lx + bw - 18].forEach(function(bx){ ctx.fillRect(bx, ly - 23, 6, bh + 23); });
+    ctx.fillRect(lx - 3, ly - 2, bw + 6, 4);
+    ctx.fillStyle = '#ffd877'; ctx.fillRect(cx - 7, ly - 6, 14, 15); ctx.fillStyle = '#5a3412'; ctx.fillRect(cx - 1.5, ly + 1, 3, 5);
+    ctx.restore();
+    // Funkeln
+    if (clar > .85) { for (var s = 0; s < 5; s++) { var ph = (t*1.3 + s*1.7) % 3; if (ph < 1) { var sx = cx - 40 + s*20, sy = by - 50 - (s%2)*12; ctx.fillStyle = 'rgba(255,240,190,' + (1 - ph) + ')'; ctx.beginPath(); ctx.arc(sx, sy, 1.5 + 2*(1 - ph), 0, Math.PI*2); ctx.fill(); } } }
+    // Schwebeteilchen
+    P.forEach(function(p){ if (p.a <= 0) return; ctx.fillStyle = 'rgba(196,168,112,' + (p.a*(.35 + .45*mud)) + ')'; ctx.beginPath(); ctx.arc(p.x*Wd, p.y*H, p.r, 0, Math.PI*2); ctx.fill(); });
+    // Trübung
+    if (mud > .05) { ctx.fillStyle = 'rgba(112,98,62,' + (mud*.5) + ')'; ctx.fillRect(0, 0, Wd, H); }
+    // Oberfläche
+    ctx.fillStyle = 'rgba(255,255,255,' + (.06 + .06*clar) + ')'; ctx.beginPath(); ctx.moveTo(0, 0);
+    for (var q = 0; q <= 60; q++) { var qx = Wd*q/60; ctx.lineTo(qx, 8 + Math.sin(q*.45 + t*2)*3 + Math.sin(q*.17 - t*1.3)*2); }
+    ctx.lineTo(Wd, 0); ctx.closePath(); ctx.fill();
+    if (!fin && clar > .97) { fin = true; still.disabled = true; noise.disabled = true; done(); }
+    raf = requestAnimationFrame(frame);
+  }
+  raf = requestAnimationFrame(frame);
+  var ro = function(){ size(); }; window.addEventListener('resize', ro);
+  onCleanup(function(){ cancelAnimationFrame(raf); window.removeEventListener('resize', ro); });
+};
+W.scale = function(w, sl, done){
+  var sb = el('div','scalebox');
+  sb.innerHTML = '<div class="post"></div><div class="base"></div><div class="beamw"><div class="pan l"><i></i><div>' + sl.left + '</div></div><div class="pan r"><i></i><div>' + sl.right + '</div></div></div>';
+  var beam = sb.querySelector('.beamw'), pans = sb.querySelectorAll('.pan');
+  function tilt(a){ beam.style.transform = 'rotate(' + a + 'deg)'; pans.forEach(function(p){ p.style.transform = 'rotate(' + (-a) + 'deg)'; }); }
+  var box = el('div','opts'), n = 0;
+  sl.items.forEach(function(it){
+    var b = el('button','opt', 'Was nützt mir <b>' + it[0] + '</b>, wenn ich dafür <b>' + it[1] + '</b> verliere?');
+    b.onclick = function(){ if (b.disabled) return; b.disabled = true; b.classList.add('ok'); b.innerHTML += ' <span class="muted">— Nichts.</span>'; n++; tilt(n * 6); if (n === sl.items.length) done(); };
+    box.appendChild(b);
+  });
+  tilt(-8);
+  w.appendChild(sb); w.appendChild(box);
+};
+
+W.veil = function(w, sl, done){
+  var v = el('div','veil open', '<div class="holy">' + sl.inner + '</div>');
+  w.appendChild(v);
+  // gezackte Risslinie erzeugen (grobe Zacken + feine Ausfransung)
+  var pts = [], y = 0, x = 50;
+  while (y < 100) {
+    pts.push([x, y]);
+    var big = Math.random() < .35;
+    y += big ? 4 + Math.random()*5 : 1.2 + Math.random()*2;
+    x = 50 + (Math.random() - .5) * (big ? 11 : 4) + (x - 50) * .4;
+  }
+  pts.push([50 + (Math.random() - .5)*4, 100]);
+  var line = pts.map(function(p){ return p[0].toFixed(2) + ',' + p[1].toFixed(2); }).join(' ');
+  var edge = pts.map(function(p){ return p[0].toFixed(2) + '% ' + p[1].toFixed(2) + '%'; }).join(', ');
+  var edgeR = pts.map(function(p){ return (p[0] - .8).toFixed(2) + '% ' + p[1].toFixed(2) + '%'; }).join(', ');
+  var cur = el('div','curtain');
+  cur.innerHTML = '<div class="ch l"><div class="cf" style="clip-path:polygon(0 0, ' + edge + ', 0 100%)"></div></div>' +
+                  '<div class="ch r"><div class="cf" style="clip-path:polygon(100% 0, ' + edgeR + ', 100% 100%)"></div></div>' +
+                  '<svg class="crack" viewBox="0 0 100 100" preserveAspectRatio="none"><polyline pathLength="1" points="' + line + '"/></svg>' +
+                  '<div class="cc"><div class="ct">' + sl.ctext + '</div></div>';
+  var b = el('button','btn', sl.btn);
+  cur.querySelector('.cc').appendChild(b);
+  b.onclick = function(){
+    b.disabled = true; cur.classList.add('tearing');
+    setTimeout(function(){ cur.classList.add('torn'); app.classList.add('dawn','lit1','lit'); app.style.setProperty('--lift', 1); }, 1100);
+    setTimeout(function(){ cur.style.display = 'none'; done(); }, 2700);
+  };
+  var app = document.getElementById('app');
+  onCleanup(function(){ app.classList.remove('dawn','lit1','lit'); app.style.setProperty('--lift', 0); });
+  stage.appendChild(cur);
+};
+W.spiral = function(w, sl, done){
+  var r = el('div','spiral'); r.appendChild(el('div','ring'));
+  var nodes = sl.items.map(function(t, i){ var n = el('div','nd n' + i, t); r.appendChild(n); return n; });
+  var c = el('div','sc', 'Runde 1'); r.appendChild(c);
+  var k = 0, round = 1;
+  var iv = setInterval(function(){
+    nodes.forEach(function(n){ n.classList.remove('on'); }); nodes[k].classList.add('on');
+    k = (k + 1) % nodes.length;
+    if (k === 0) { round++; c.textContent = 'Runde ' + round; r.style.setProperty('--heat', Math.min(1, round / 6)); }
+  }, 650);
+  onCleanup(function(){ clearInterval(iv); });
+  var b = el('button','btn', sl.btn);
+  b.onclick = function(){ clearInterval(iv); r.classList.add('stop'); c.innerHTML = '<svg viewBox="0 0 40 56" width="44" height="62"><rect x="16" y="2" width="8" height="52" rx="2" fill="#f2c25b"/><rect x="4" y="14" width="32" height="8" rx="2" fill="#f2c25b"/></svg>'; b.disabled = true; setTimeout(done, 1000); };
+  w.appendChild(r); w.appendChild(b);
+};
+W.embrace = function(w, sl, done){
+  var fig = function(sc, tear){ return '<svg viewBox="0 0 60 120" width="' + (60*sc) + '" height="' + (120*sc) + '"><circle cx="30" cy="18" r="14" fill="#c9d3e8"/><path d="M8 118 L12 48 Q30 34 48 48 L52 118 Z" fill="#c9d3e8"/>' + (tear ? '<path class="tear" d="M40 24 q3 6 0 9 q-3 -3 0 -9z" fill="#8ec5ff"/>' : '') + '</svg>'; };
+  var box = el('div','emb', '<div class="eglow"></div><div class="dad">' + fig(1.25, false) + '</div><div class="kid">' + fig(.62, true) + '</div>');
+  var b = el('button','btn', sl.btn);
+  var app = document.getElementById('app');
+  b.onclick = function(){ box.classList.add('held'); b.disabled = true; app.classList.add('dawn','lit1','lit'); app.style.setProperty('--lift', 1); setTimeout(done, 1500); };
+  onCleanup(function(){ app.classList.remove('dawn','lit1','lit'); app.style.setProperty('--lift', 0); });
+  w.appendChild(box); w.appendChild(b);
+};
+W.scutum = function(w, sl, done){
+  var P = {V:[150,34], S:[40,226], G:[260,226], D:[150,152]};
+  var names = [['V','Vater','Der Vater'],['S','Sohn','Der Sohn'],['G','Geist','Der Heilige Geist']];
+  var line = function(a, b, cls, lab){ var A = P[a], B = P[b], mx = (A[0]+B[0])/2, my = (A[1]+B[1])/2; return '<g class="' + cls + '"><line x1="' + A[0] + '" y1="' + A[1] + '" x2="' + B[0] + '" y2="' + B[1] + '"/><text x="' + mx + '" y="' + (my+4) + '">' + lab + '</text></g>'; };
+  var svg = '<svg viewBox="0 0 300 270">' + line('V','S','o VS','ist nicht') + line('V','G','o VG','ist nicht') + line('S','G','o SG','ist nicht') + line('V','D','i iV','ist') + line('S','D','i iS','ist') + line('G','D','i iG','ist');
+  svg += '<g class="god"><circle cx="150" cy="152" r="30"/><text x="150" y="157">Gott</text></g>';
+  names.forEach(function(n){ var c = P[n[0]]; svg += '<g class="node" data-k="' + n[0] + '"><circle cx="' + c[0] + '" cy="' + c[1] + '" r="30"/><text x="' + c[0] + '" y="' + (c[1]+5) + '">' + n[1] + '</text></g>'; });
+  svg += '</svg>';
+  var t = el('div','trin scut', svg);
+  var panel = el('div','panel', '<span class="muted">Tippe auf Vater, Sohn und Heiligen Geist.</span>');
+  t.appendChild(panel);
+  var seen = {};
+  t.querySelectorAll('.node').forEach(function(g){
+    g.addEventListener('click', function(){
+      var k = g.getAttribute('data-k'), i = 'VSG'.indexOf(k), n = names[i], others = names.filter(function(x){ return x[0] !== k; });
+      g.classList.add('v'); t.querySelector('.i' + k).classList.add('on');
+      t.querySelectorAll('.o').forEach(function(o){ if (o.classList.contains('VS') && (k==='V'||k==='S') || o.classList.contains('VG') && (k==='V'||k==='G') || o.classList.contains('SG') && (k==='S'||k==='G')) o.classList.add('on'); });
+      panel.innerHTML = '<b>' + n[2] + ' ist Gott.</b><br>' + n[2] + ' ist nicht ' + others[0][2].replace('Der','der') + ' und nicht ' + others[1][2].replace('Der','der') + '.';
+      seen[k] = 1; if (Object.keys(seen).length === 3) done();
+    });
+  });
+  w.appendChild(t);
+};
+
+W.mile = function(w, sl, done){
+  var m = el('div','mile', '<div class="trk"><div class="seg s1"><i></i></div><div class="seg s2"><i></i></div></div><div class="walker"></div><div class="labs"><span>' + sl.m1 + '</span><span class="l2">' + sl.m2 + '</span></div>');
+  var b = el('button','btn', sl.btn);
+  b.onclick = function(){ m.classList.add('go'); b.disabled = true; setTimeout(done, 2300); };
+  w.appendChild(m); w.appendChild(b);
+};
+W.copies = function(w, sl, done){
+  var g = el('div','copies');
+  var scroll = '<svg viewBox="0 0 40 30" width="38" height="28"><rect x="5" y="4" width="30" height="22" rx="2" fill="currentColor" opacity=".9"/><circle cx="5" cy="15" r="4" fill="currentColor"/><circle cx="35" cy="15" r="4" fill="currentColor"/><g stroke="#1a1406" stroke-width="1.4" opacity=".55"><line x1="10" y1="10" x2="30" y2="10"/><line x1="10" y1="15" x2="30" y2="15"/><line x1="10" y1="20" x2="26" y2="20"/></g></svg>';
+  var cells = sl.cities.map(function(c){ var d = el('div','cp', scroll + '<span>' + c + '</span>'); g.appendChild(d); return d; });
+  var b = el('button','btn', sl.btn), msg = el('div','panel', '<span class="muted">' + sl.cities.length + ' Gemeinden, ' + sl.cities.length + ' unabhängige Abschriften – stellvertretend für Tausende.</span>');
+  b.onclick = function(){
+    var k = Math.floor(Math.random() * cells.length);
+    cells[k].classList.add('fake'); b.disabled = true;
+    setTimeout(function(){ g.classList.add('cmp'); msg.innerHTML = '<b>Die Änderung fällt sofort auf.</b> Die Abschrift aus ' + sl.cities[k] + ' weicht ab – alle anderen stimmen überein.'; done(); }, 900);
+  };
+  w.appendChild(g); w.appendChild(b); w.appendChild(msg);
+};
+W.pillars = function(w, sl, done){
+  var t = el('div','temple');
+  t.appendChild(el('div','roof', '<span>' + sl.roof + '</span>'));
+  var row = el('div','cols'), panel = el('div','panel', '<span class="muted">Tippe auf die Säulen.</span>'), seen = {};
+  sl.items.forEach(function(it, i){
+    var b = el('button','col', '<span>' + it.n + '</span>');
+    b.onclick = function(){ row.querySelectorAll('.col').forEach(function(x){ x.classList.remove('cur'); }); b.classList.add('on','cur'); panel.innerHTML = '<b>' + it.n + ':</b> ' + it.b; seen[i] = 1; if (Object.keys(seen).length === sl.items.length) { t.classList.add('all'); done(); } };
+    row.appendChild(b);
+  });
+  t.appendChild(row); t.appendChild(el('div','base'));
+  w.appendChild(t); w.appendChild(panel);
+};
+W.gap = function(w, sl, done){
+  var max = Math.max.apply(null, sl.rows.map(function(r){ return r.v; })), n = 0;
+  var box = el('div','gap');
+  sl.rows.forEach(function(r){
+    var b = el('button','grow' + (r.hi ? ' hi' : ''), '<span class="gn">' + r.n + '</span><span class="gb"><i></i></span><span class="gv">?</span>');
+    b.onclick = function(){ if (b.classList.contains('open')) return; b.classList.add('open'); b.querySelector('i').style.width = Math.max(3, 100*r.v/max) + '%'; b.querySelector('.gv').textContent = '≈ ' + r.v + ' Jahre'; n++; if (n === sl.rows.length) done(); };
+    box.appendChild(b);
+  });
+  w.appendChild(box);
+};
+W.bloom = function(w, sl, done){
+  var g = el('div','blooms'), n = 0;
+  sl.items.forEach(function(it){
+    var petals = '';
+    for (var i = 0; i < 8; i++) petals += '<i class="petal" style="--a:' + (i*45) + 'deg"></i>';
+    var b = el('button','bloom', '<span class="stem"></span><span class="flower">' + petals + '<i class="core"></i></span><b>' + it.t + '</b><span class="bt">' + it.b + '</span>');
+    b.onclick = function(){
+      if (b.classList.contains('open') || b.classList.contains('wait')) return;
+      b.classList.add('open'); b.classList.remove('next'); n++;
+      var nx = g.children[n]; if (nx) { nx.classList.remove('wait'); nx.classList.add('next'); }
+      if (n === sl.items.length) done();
+    };
+    if (g.children.length) b.classList.add('wait'); else b.classList.add('next');
+    g.appendChild(b);
+  });
+  w.appendChild(g);
+};
+var BUD = '<svg viewBox="0 0 24 30" width="20" height="25"><path d="M12 29 V14" stroke="#5f8a4a" stroke-width="2" stroke-linecap="round"/><path d="M12 15 C7 13 7 6 12 2 C17 6 17 13 12 15Z" fill="#5f8a4a"/><path d="M12 20 q-5 -1 -6 -5 q5 0 6 5z" fill="#4e7a3c"/></svg>';
+var BUD_OPEN = '<svg viewBox="0 0 24 30" width="20" height="25"><path d="M12 29 V14" stroke="#5f8a4a" stroke-width="2" stroke-linecap="round"/><path d="M12 15 C6 13 6 5 9 3 L12 7 L15 3 C18 5 18 13 12 15Z" fill="#5f8a4a"/><path d="M9.5 4.5 L12 8 L14.5 4.5 C13.5 2 10.5 2 9.5 4.5Z" fill="#f2c25b"/><path d="M12 20 q-5 -1 -6 -5 q5 0 6 5z" fill="#4e7a3c"/></svg>';
+var FLOWER = (function(){ var p = ''; for (var i = 0; i < 8; i++) p += '<ellipse cx="12" cy="6" rx="3" ry="5" fill="#f6d27a" transform="rotate(' + (i*45) + ' 12 12)"/>'; return '<svg viewBox="0 0 24 24" width="24" height="24">' + p + '<circle cx="12" cy="12" r="3.2" fill="#e2a640"/></svg>'; })();
+var SCALE = '<svg viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.2em"><g fill="none" stroke="#e2b340" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17M7 20h10M4 7h16"/><path d="M6 7l-3 7h6zM18 7l-3 7h6z"/></g></svg>';
+var ICON_LICHT = '<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="11" fill="#ffd877"/><g stroke="#ffd877" stroke-width="3" stroke-linecap="round"><line x1="32" y1="6" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="58"/><line x1="6" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="58" y2="32"/><line x1="13.6" y1="13.6" x2="19.3" y2="19.3"/><line x1="44.7" y1="44.7" x2="50.4" y2="50.4"/><line x1="13.6" y1="50.4" x2="19.3" y2="44.7"/><line x1="44.7" y1="19.3" x2="50.4" y2="13.6"/></g></svg>';
+var ICON_ACKER = '<svg viewBox="0 0 64 64"><path d="M4 48 Q32 36 60 48 L60 60 L4 60Z" fill="#8c6a3e"/><path d="M4 52 Q32 42 60 52" stroke="#5b4024" stroke-width="2" fill="none"/><g stroke="#a8691a" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M32 46 V18"/><path d="M32 22 q-7 -2 -9 -9 q7 1 9 9"/><path d="M32 22 q7 -2 9 -9 q-7 1 -9 9"/><path d="M32 31 q-7 -2 -9 -9 q7 1 9 9"/><path d="M32 31 q7 -2 9 -9 q-7 1 -9 9"/></g><circle cx="32" cy="54" r="3.5" fill="#ffd877"/></svg>';
+
+/* Start */
+if (S.pos && ST[S.pos[0]] && (FREE || stationOpen(S.pos[0]))) showMap(); else showMap();
+})();
+
+</script>
+</body>
+</html>
