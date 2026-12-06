@@ -1046,7 +1046,7 @@ function stationDone(s){ for (var i = 0; i < ST[s].slides.length; i++) if (!slid
 var TODAY = window.KURS_HEUTE ? new Date(window.KURS_HEUTE) : new Date();
 function adventMode(){ var m = TODAY.getMonth(), d = TODAY.getDate(); return !FREE && ((m === 10 && d >= 20) || (m === 11 && d <= 24)); }
 function dateOpen(s){ return !adventMode() || (TODAY.getMonth() === 11 && TODAY.getDate() >= s+1); }
-function stationOpen(s){ return FREE || stationDone(s) || ((s === 0 || stationDone(s-1)) && dateOpen(s)); }
+function stationOpen(s){ if (FREE || stationDone(s)) return true; if (adventMode() || TODAY.getMonth() === 11) return dateOpen(s); return s === 0 || stationDone(s-1); }
 function firstOpen(s){ for (var i = 0; i < ST[s].slides.length; i++) if (!slideDone(s,i)) return (i > 0 && !S.done[key(s,i-1)]) ? 0 : i; return 0; }
 function setTheme(p){ document.body.className = 'licht'; }
 
@@ -1146,7 +1146,12 @@ function showMap(highlight){
   m.appendChild(el('h1','', 'Das verborgene Licht<em>Friede des Herzens</em>'));
   m.appendChild(el('div','lead', (adv ? 'Ein Adventskalender mit 24 Türen – Gedanken aus den Büchern von Norbert Prebeck. Jeden Tag öffnet sich eine Tür.' : 'Ein Weg durch 24 Türen – Gedanken aus den Büchern von Norbert Prebeck. Jede Tür öffnet sich, wenn die vorige geschafft ist.') + (FREE ? ' In dieser Version sind alle Türen offen.' : ' Hinter jeder zündest du eine Kerze an.')));
   var nextS = -1;
-  for (var s = 0; s < ST.length; s++) if (!stationDone(s)) { nextS = s; break; }
+  if (adv) {
+    var td = (TODAY.getMonth() === 11) ? Math.min(TODAY.getDate(), ST.length) - 1 : -1;
+    if (td >= 0 && !stationDone(td)) nextS = td;
+    else for (var s = 0; s < ST.length; s++) if (!stationDone(s) && stationOpen(s)) { nextS = s; break; }
+    if (nextS < 0) for (var s = 0; s < ST.length; s++) if (!stationDone(s)) { nextS = s; break; }
+  } else for (var s = 0; s < ST.length; s++) if (!stationDone(s)) { nextS = s; break; }
   if (highlight != null) nextS = highlight;
   var cal = el('div','cal'), lit = false;
   ST.forEach(function(st, s){
@@ -1169,7 +1174,7 @@ function showMap(highlight){
   var cw = el('div','calwrap'); cw.appendChild(cal); m.appendChild(cw);
   var row = el('div','maprow');
   if (nextS >= 0) {
-    var go = el('button','btn', (Object.keys(S.done).length ? 'Weiter: Tür ' : 'Tür ' ) + (nextS+1) + (Object.keys(S.done).length ? '' : ' öffnen'));
+    var go = el('button','btn', adv ? 'Tür ' + (nextS+1) + ' öffnen' : (Object.keys(S.done).length ? 'Weiter: Tür ' : 'Tür ' ) + (nextS+1) + (Object.keys(S.done).length ? '' : ' öffnen'));
     if (!stationOpen(nextS)) { go.textContent = 'Tür ' + (nextS+1) + ' öffnet sich am ' + (nextS+1) + '. Dezember'; go.disabled = true; go.classList.add('wait'); }
     go.onclick = function(){ var d = cal.children[nextS]; if (d) d.onclick(); };
     row.appendChild(go);
