@@ -1026,8 +1026,9 @@ window.STATIONS = [
 var FREE = window.KURS_FREI === true || /[?&]frei\b/.test(location.search);
 var KEY = 'lichtfrieden_v1' + (FREE ? '_frei' : '');
 var S = {done:{}, refl:{}, pos:null, mood:{}, moodl:{}, lit:{}};
-try { var raw = localStorage.getItem(KEY); if (raw) { var o = JSON.parse(raw); S.done = o.done||{}; S.refl = o.refl||{}; S.pos = o.pos||null; S.mood = o.mood||{}; S.moodl = o.moodl||{}; S.lit = o.lit||{}; } } catch(e) {}
-function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} }
+/* Nichts wird gespeichert (Norbert, 13.12.2026): Der Stand lebt nur im Arbeitsspeicher; vergangene Türen stehen ohnehin offen. */
+try { ['lichtfrieden_v1','lichtfrieden_v1_frei'].forEach(function(k){ localStorage.removeItem(k); sessionStorage.removeItem(k); }); } catch(e) {}
+function save(){}
 
 var ST = window.STATIONS;
 var $ = function(id){ return document.getElementById(id); };
@@ -1040,7 +1041,8 @@ function el(tag, cls, html){ var e = document.createElement(tag); if (cls) e.cla
 function shuffle(a){ a = a.slice(); for (var i = a.length-1; i > 0; i--) { var j = Math.floor(Math.random()*(i+1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 function shake(e){ e.classList.remove('shake'); void e.offsetWidth; e.classList.add('shake'); }
 function key(s,i){ return s + '-' + i; }
-function slideDone(s,i){ return ST[s].slides[i].type === 'title' || !!S.done[key(s,i)]; }
+function vergangen(s){ return !FREE && TODAY.getMonth() === 11 && s+1 < TODAY.getDate(); }
+function slideDone(s,i){ return vergangen(s) || ST[s].slides[i].type === 'title' || !!S.done[key(s,i)]; }
 function isDone(s,i){ return FREE || slideDone(s,i); }
 function stationDone(s){ for (var i = 0; i < ST[s].slides.length; i++) if (!slideDone(s,i)) return false; return true; }
 var TODAY = window.KURS_HEUTE ? new Date(window.KURS_HEUTE) : new Date();
@@ -1161,7 +1163,7 @@ function showMap(highlight){
     d.disabled = !open;
     d.title = (s+1) + '. ' + st.t;
     d.setAttribute('aria-label', 'Tür ' + (s+1) + ': ' + st.t);
-    if (dn && !S.lit[s]) { d.classList.add('ignite'); S.lit[s] = 1; lit = true; }
+    if (dn && !S.lit[s]) { if (!vergangen(s)) d.classList.add('ignite'); S.lit[s] = 1; lit = true; }
     d.onclick = function(){
       var go = function(){ showSlide(s, FREE ? 0 : (stationDone(s) ? 0 : firstOpen(s))); };
       if (dn) return go();
@@ -1182,10 +1184,10 @@ function showMap(highlight){
     var en = el('button','btn','Abschluss ansehen'); en.onclick = showEnd; row.appendChild(en);
   }
   var rs = el('button','reset','Neu beginnen');
-  rs.onclick = function(){ if (confirm('Wirklich allen Fortschritt, alle Kerzen und alle Notizen auf diesem Gerät löschen?')) { S = {done:{},refl:{},pos:null,mood:{},moodl:{},lit:{}}; try { localStorage.removeItem(KEY); } catch(e) {} showMap(); } };
+  rs.onclick = function(){ if (confirm('Wirklich den Stand von heute und alle Notizen löschen?')) { S = {done:{},refl:{},pos:null,mood:{},moodl:{},lit:{}};  showMap(); } };
   row.appendChild(rs);
   m.appendChild(row);
-  m.appendChild(el('div','recht', 'Dein Stand und deine Notizen bleiben nur in diesem Browser auf diesem Gerät gespeichert. <a href="datenschutz.html">Datenschutz</a> · <a href="impressum.html">Impressum</a>'));
+  m.appendChild(el('div','recht', 'Vergangene Türen stehen offen. Gespeichert wird nichts – auch keine Notizen. <a href="datenschutz.html">Datenschutz</a> · <a href="impressum.html">Impressum</a>'));
   stage.appendChild(m);
 }
 
